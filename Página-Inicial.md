@@ -1,4 +1,4 @@
-# Projeto de Software
+# Projeto de Software - PlaSeg
 
 ## Visão Geral
 
@@ -25,13 +25,13 @@ Abaixo segue uma figura de como a arquitetura funciona no contexto da **Plaseg**
 
 ### Backend — Clean Architecture
 
-O **Backend** do sistema adota o padrão **Arquitetura Limp**a, uma abordagem que divide a aplicação em camadas bem definidas, permitindo uma separação clara entre a lógica de negócio e os detalhes de infraestrutura, como bancos de dados e frameworks externos.
+O **Backend** do sistema adota o padrão **Arquitetura Limpa**, uma abordagem que divide a aplicação em camadas bem definidas, permitindo uma separação clara entre a lógica de negócio e os detalhes de infraestrutura, como bancos de dados e frameworks externos.
 
 As camadas do Backend são organizadas da seguinte forma:
-* **Entidades**: Representam os objetos de negócio. As entidades são independentes de qualquer framework ou tecnologia externa, o que significa que podem ser reutilizadas em outros contextos ou sistemas.
-* **Casos de Uso** (Use Cases): Contêm a lógica de aplicação específica. Os casos de uso são responsáveis por coordenar as operações do sistema, garantindo que as regras de negócio sejam aplicadas corretamente.
-* **Gateways/Interfaces**: Definem contratos para comunicação entre o sistema e o mundo externo. Isso inclui interfaces de entrada (Controllers) e de saída (Repositórios, APIs externas). A principal função dessas interfaces é garantir que as interações com o sistema sejam feitas de forma desacoplada e flexível.
-* **Infraestrutura**: Implementa as interfaces de forma concreta. Essa camada é responsável por implementar as funcionalidades necessárias para a comunicação com os sistemas externos.
+* **Core**: Contém componentes fundamentais e reutilizáveis do sistema. Inclui entidades básicas, gerenciamento de erros padronizado e utilitários que podem ser acessados por todas as outras camadas.
+* **Domain**: Abriga toda a lógica de negócio da aplicação. Define entidades do domínio, interfaces de repositórios e implementa casos de uso que orquestram as operações do sistema.
+* **Infra**: Contêm a lógica de aplicação específica. Os casos de uso são responsáveis por coordenar as operações do sistema, garantindo que as regras de negócio sejam aplicadas corretamente.
+* **Tests**: Fornece recursos necessários para testar a aplicação de forma isolada. Inclui mocks criptográficos, factories para criação de objetos de teste e repositórios em memória.
 
 Essa organização permite alta independência entre regras de negócio e detalhes técnicos, além de facilitar a manutenção e evolução do sistema. 
 
