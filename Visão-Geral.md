@@ -1,7 +1,3 @@
-# Projeto de Software - PlaSeg
-
-## Visão Geral
-
 A Plaseg é uma plataforma voltada para a gestão de segurança pública, com foco em conectar municípios a oportunidades de financiamento e editais que promovam a modernização e o fortalecimento das políticas de segurança. O sistema é estruturado em dois grandes módulos: **Frontend** e **Backend**.
 
 **Arquitetura de Módulos**
