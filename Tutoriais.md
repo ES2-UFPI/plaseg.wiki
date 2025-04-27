@@ -1,5 +1,3 @@
-# Tutoriais
-
 Nesta página estão disponíveis quatro tutoriais básicos sobre:
 
 1. Como configurar o ambiente para rodar tanto o frontend, quanto o backend.
