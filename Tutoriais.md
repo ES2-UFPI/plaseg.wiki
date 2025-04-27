@@ -9,6 +9,11 @@ Nesta página estão disponíveis quatro tutoriais básicos sobre:
 
 Os tutoriais estarão disponíveis nos links logo abaixo e também em texto ao decorrer da página.
 
+- Configurando o Ambiente: 
+- Git e GitHub:
+- Backend:
+- Frontend:
+
 ## Configurando o Ambiente
 
 ### Terminal
