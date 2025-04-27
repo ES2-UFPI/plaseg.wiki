@@ -1,7 +1,3 @@
-# Projeto de Software - PlaSeg
-
-## Diagrama de Implantação
-
 ![image](https://github.com/user-attachments/assets/0488d68d-2bab-425b-9ad2-977e4eb77dfc)
 
 O diagrama C4 de implantação do **Plaseg** descreve a interação de um **Usuário** via navegador (**HTML5**) com a Plaseg. O sistema é composto por três contêineres:
