@@ -1,7 +1,3 @@
-# Projeto de Software - PlaSeg
-
-## Definição Tecnológica
-
 ### Frontend
 
 Os tecnologias que serão usadas na plataforma web e na Api REST estão descritas abaixo:
