@@ -54,37 +54,3 @@ A Figura abaixo demonstra como a **Arquitetura Limpa** funciona no sistema:
 * **Banco de Dados Relacional**: A ser especificado como PostgreSQL, para garantir a persistência de dados de forma eficiente e confiável.
 
 Futuramente, também estão previstas integrações com serviços de dados públicos de municípios e sistemas de editais.
-## Detalhamento dos módulos
-
-## Diagrama de Implantação
-![image](https://github.com/user-attachments/assets/0488d68d-2bab-425b-9ad2-977e4eb77dfc)
-
-
-O diagrama C4 de implantação do **Plaseg** descreve a interação de um **Usuário** via navegador (**HTML5**) com a Plaseg. O sistema é composto por três contêineres:
-
-1. **Frontend Web Application** (React.js + TypeScript.js): Interface interativa, se comunica com a API via **HTTPS (REST)**.
-2. **API REST** (Node.js + TypeScript.js + Fastify + Prisma): Gerencia a lógica de negócios, conectando-se ao banco de dados por **TCP/IP (pg)**.
-3. **PostgreSQL Database** (PostgreSQL): Armazena dados da aplicação (usuários, registros, etc.).
-
-## Definição Tecnológica
-
-### Frontend
-
-Os tecnologias que serão usadas na plataforma web e na Api REST estão descritas abaixo:
-
-| Tecnologia | Motivação                                                                                                   |
-|-------------|-------------------------------------------------------------------------------------------------------------|
-| TypeScript  | Adiciona tipagem estática ao JavaScript, melhorando a qualidade do código, facilitando a manutenção e reduzindo erros durante o desenvolvimento |
-| ReactJS     | Biblioteca para construção de interfaces que utiliza componentes reutilizáveis, oferecendo ótima performance e um ecossistema maduro de ferramentas |
-| Vite        | Ferramenta de build moderna que proporciona inicialização instantânea e hot module replacement extremamente rápido, acelerando o desenvolvimento |
-| Railway     | Plataforma de deploy que simplifica a implantação e hospedagem, permitindo foco no desenvolvimento em vez de configurações de infraestrutura     |
-
-### Backend
-
-| Tecnologia | Motivação                                                                                                     |
-|-------------|---------------------------------------------------------------------------------------------------------------|
-| TypeScript  | Fornece tipagem estática para melhorar a robustez do código, documentação em tempo real e reduz bugs em produção |
-| Node.js     | Ambiente de execução JavaScript no servidor que permite compartilhar código com o frontend e oferece execução assíncrona eficiente |
-| Fastify     | Framework para construir APIs REST de alto desempenho com baixo overhead, rápido e que suporta facilmente plugins e esquemas de validação |
-| Railway     | Simplifica o processo de deploy e gerenciamento de infraestrutura, permitindo integração contínua e foco no desenvolvimento |
-| Swagger     | Ferramenta para documentação automática de APIs que facilita o teste, desenvolvimento e integração com outros sistemas |
