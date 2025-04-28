@@ -77,3 +77,30 @@ Gerencia o cadastro e controle de atas de registro de preço das empresas.
 #### Padrões de Projeto Utilizados:
 
 - **Factory**: Utilizado para criar instâncias de atas de registro de preço de maneira padronizada, considerando variações como o tipo de empresa, o conjunto de produtos associados e a moeda utilizada. A Factory centraliza a lógica de montagem das atas, garantindo que todos os campos obrigatórios sejam preenchidos corretamente e que valores financeiros sejam ajustados de acordo com o sistema de conversão de moedas, quando necessário. Isso facilita a manutenção e permite a criação de atas de forma flexível para diferentes contextos.
+
+## Módulo de Oportunidades
+
+Responsável pela gestão de oportunidades de financiamento disponíveis para os municípios.
+
+#### Funcionalidades:
+
+- Cadastro de oportunidades (Administrador)
+- Listagem de oportunidades disponíveis
+- Visualização detalhada de oportunidades
+- Inscrição em oportunidades (Município)
+
+#### Interfaces:
+
+- Formulário de cadastro de oportunidades com campos para documentação necessária
+- Listagem visual de oportunidades em formato de cards
+- Tela de detalhamento completo da oportunidade
+- Modal de confirmação para inscrição
+
+#### Integrações:
+
+- Sistema de notificação para prazos de inscrição
+- Vínculo com o módulo de consultoria e projetos
+
+#### Padrões de Projeto Utilizados:
+
+- 
