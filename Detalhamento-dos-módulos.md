@@ -183,7 +183,7 @@ Responsável pela gestão geral da plataforma.
 
 #### Padrões de Projeto Utilizados:
 
-- 
+- **Facade**: utilizado para simplificar a comunicação com os diversos módulos da plataforma, fornecendo uma interface única para operações administrativas complexas que envolvem múltiplos sistemas (ex: atualização de usuário e sincronização de permissões).
 
 ## Módulo de Segurança e Privacidade
 
