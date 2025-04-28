@@ -53,6 +53,7 @@ Este módulo gerencia o cadastro e controle de produtos no sistema, tanto produt
 #### Padrões de Projeto Utilizados:
 
 - **Factory**: Para criar instâncias de Produto, principalmente se o cadastro de produto geral e específico tiver pequenas variações na criação (e para não deixar essa lógica poluída nos casos de uso).
+- **Facade**: O padrão Facade é utilizado para simplificar a interação com os casos de uso de produtos. O use case de Products oferece uma interface única para operações como cadastro, listagem e exclusão de produtos, evitando que o controller precise interagir com cada caso de uso separadamente.
 
 ## Módulo de Atas de Registro de Preço
 
