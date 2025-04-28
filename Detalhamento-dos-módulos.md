@@ -76,4 +76,4 @@ Gerencia o cadastro e controle de atas de registro de preço das empresas.
 
 #### Padrões de Projeto Utilizados:
 
-- **Factory**: 
+- **Factory**: Utilizado para criar instâncias de atas de registro de preço de maneira padronizada, considerando variações como o tipo de empresa, o conjunto de produtos associados e a moeda utilizada. A Factory centraliza a lógica de montagem das atas, garantindo que todos os campos obrigatórios sejam preenchidos corretamente e que valores financeiros sejam ajustados de acordo com o sistema de conversão de moedas, quando necessário. Isso facilita a manutenção e permite a criação de atas de forma flexível para diferentes contextos.
