@@ -50,4 +50,4 @@ Este módulo gerencia o cadastro e controle de produtos no sistema, tanto produt
 
 #### Padrões de Projeto Utilizados:
 
-- Factory: Para criar instâncias de Produto, principalmente se o cadastro de produto geral e específico tiver pequenas variações na criação (e para não deixar essa lógica poluída nos casos de uso).
+- **Factory**: Para criar instâncias de Produto, principalmente se o cadastro de produto geral e específico tiver pequenas variações na criação (e para não deixar essa lógica poluída nos casos de uso).
