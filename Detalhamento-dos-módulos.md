@@ -210,4 +210,6 @@ Responsável pela proteção dos dados e controle de acesso.
 
 #### Padrões de Projeto Utilizados:
 
-- 
+- **Proxy**: utilizado para proteger recursos sensíveis, interceptando requisições e verificando permissões de acesso antes de permitir operações na plataforma.
+- **Singleton**: aplicado na configuração de serviços críticos como criptografia, autenticação e rotinas de backup, garantindo que apenas uma instância dos serviços sensíveis esteja ativa durante a execução da aplicação.
+- **Observer**: usado para a auditoria de ações, notificando automaticamente o módulo de logs ou segurança sempre que uma operação relevante (login, alteração de dados, tentativa de acesso indevido) ocorre.
