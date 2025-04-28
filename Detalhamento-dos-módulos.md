@@ -51,3 +51,29 @@ Este módulo gerencia o cadastro e controle de produtos no sistema, tanto produt
 #### Padrões de Projeto Utilizados:
 
 - **Factory**: Para criar instâncias de Produto, principalmente se o cadastro de produto geral e específico tiver pequenas variações na criação (e para não deixar essa lógica poluída nos casos de uso).
+
+## Módulo de Atas de Registro de Preço
+
+Gerencia o cadastro e controle de atas de registro de preço das empresas.
+
+#### Funcionalidades:
+
+- Cadastro de atas com vinculação a produtos
+- Listagem de atas com detalhamento
+- Exclusão de atas
+
+#### Interfaces:
+
+- Formulário de cadastro com seleção de produtos
+- Visualização detalhada de atas com informações financeiras e técnicas
+- Modal de confirmação para exclusão
+
+#### Integrações:
+
+- Vínculo com o módulo de produtos
+- Sistema de conversão de moedas para valores internacionais
+
+
+#### Padrões de Projeto Utilizados:
+
+- **Factory**: 
