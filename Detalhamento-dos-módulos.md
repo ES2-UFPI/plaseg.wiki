@@ -24,6 +24,7 @@ Este módulo é responsável pelo gerenciamento das contas de usuários na plata
 #### Padrões de Projeto Utilizados:
 
 - **Proxy**: Utilizado para controlar o acesso ao serviço de autenticação e gerenciamento de usuários, permitindo adicionar camadas de segurança, como validações adicionais, limitação de requisições e cache de dados temporários sem modificar diretamente o serviço original. O proxy atua como um intermediário entre a interface do usuário e os serviços reais, garantindo maior controle e proteção das operações sensíveis.
+- **Facade**: utilizado para organizar e facilitar o uso dos vários casos de uso do módulo, como cadastrar usuário, autenticar, recuperar senha e excluir conta. O Facade expõe métodos simples e claros, mas internamente continua chamando cada UseCase especializado separadamente (não mistura responsabilidades).
 
 ## Módulo de Gestão de Produtos
 
@@ -77,6 +78,7 @@ Gerencia o cadastro e controle de atas de registro de preço das empresas.
 #### Padrões de Projeto Utilizados:
 
 - **Factory**: Utilizado para criar instâncias de atas de registro de preço de maneira padronizada, considerando variações como o tipo de empresa, o conjunto de produtos associados e a moeda utilizada. A Factory centraliza a lógica de montagem das atas, garantindo que todos os campos obrigatórios sejam preenchidos corretamente e que valores financeiros sejam ajustados de acordo com o sistema de conversão de moedas, quando necessário. Isso facilita a manutenção e permite a criação de atas de forma flexível para diferentes contextos.
+- **Facade**: Organiza o acesso aos diversos casos de uso do módulo de atas (como cadastrar, listar e excluir), deixando a camada superior (Controller, Service) mais limpa.
 
 ## Módulo de Oportunidades
 
@@ -103,7 +105,7 @@ Responsável pela gestão de oportunidades de financiamento disponíveis para os
 
 #### Padrões de Projeto Utilizados:
 
-- 
+- **Facade**: facilita o acesso organizado aos casos de uso do módulo de oportunidades (cadastrar, listar, detalhar, inscrever), sem misturar as lógicas.
 
 ## Módulo de Consultoria
 
@@ -126,7 +128,7 @@ Gerencia a contratação de consultores por municípios para auxílio em projeto
 
 #### Padrões de Projeto Utilizados:
 
-- 
+- **Facade**: organiza e expõe as ações de listagem e contratação de consultores, mantendo cada operação em seu UseCase separado.
 
 ## Módulo de Projetos
 
@@ -158,7 +160,7 @@ Gerencia o processo de criação, acompanhamento e submissão de projetos.
 
 #### Padrões de Projeto Utilizados:
 
-- 
+- **Facade**: facilita o controle e uso das operações(Consultas externas ao webhook do sistema de IA n8n) do módulo de projetos (criação, listagem, visualização, exclusão), isolando o Controller da lógica interna dos diversos UseCases.
 
 ## Módulo Administrativo
 
