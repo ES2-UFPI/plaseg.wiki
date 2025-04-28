@@ -25,6 +25,7 @@ Este módulo é responsável pelo gerenciamento das contas de usuários na plata
 
 - **Proxy**: Utilizado para controlar o acesso ao serviço de autenticação e gerenciamento de usuários, permitindo adicionar camadas de segurança, como validações adicionais, limitação de requisições e cache de dados temporários sem modificar diretamente o serviço original. O proxy atua como um intermediário entre a interface do usuário e os serviços reais, garantindo maior controle e proteção das operações sensíveis.
 - **Facade**: utilizado para organizar e facilitar o uso dos vários casos de uso do módulo, como cadastrar usuário, autenticar, recuperar senha e excluir conta. O Facade expõe métodos simples e claros, mas internamente continua chamando cada UseCase especializado separadamente (não mistura responsabilidades).
+- **Factory**: usado para criar entidades de usuário de forma padronizada, centralizando validações e configurações iniciais (ex: perfis, status de ativação, regras de senha).
 
 ## Módulo de Gestão de Produtos
 
@@ -106,6 +107,7 @@ Responsável pela gestão de oportunidades de financiamento disponíveis para os
 #### Padrões de Projeto Utilizados:
 
 - **Facade**: facilita o acesso organizado aos casos de uso do módulo de oportunidades (cadastrar, listar, detalhar, inscrever), sem misturar as lógicas.
+- **Factory**: padroniza a criação de projetos e tarefas (com status, prazos, vínculos com oportunidades).
 
 ## Módulo de Consultoria
 
@@ -129,6 +131,7 @@ Gerencia a contratação de consultores por municípios para auxílio em projeto
 #### Padrões de Projeto Utilizados:
 
 - **Facade**: organiza e expõe as ações de listagem e contratação de consultores, mantendo cada operação em seu UseCase separado.
+-**Factory**: utilizado para criar instâncias padronizadas de Consultores (com perfil, qualificações, status) e de Contratações (registro da solicitação de serviço).
 
 ## Módulo de Projetos
 
