@@ -104,3 +104,71 @@ Responsável pela gestão de oportunidades de financiamento disponíveis para os
 #### Padrões de Projeto Utilizados:
 
 - 
+
+## Módulo de Consultoria
+
+Gerencia a contratação de consultores por municípios para auxílio em projetos.
+
+#### Funcionalidades:
+
+- Listagem de consultores disponíveis
+- Contratação de consultores
+
+#### Interfaces:
+
+- Tabela de consultores com informações de contato e qualificações
+- Modal de confirmação para contratação
+
+#### Integrações:
+
+- Vínculo com o módulo de projetos
+- Sistema de comunicação entre município e consultor
+
+## Módulo de Projetos
+
+Gerencia o processo de criação, acompanhamento e submissão de projetos.
+
+#### Funcionalidades:
+
+- Listagem de tarefas necessárias para criação de projetos
+- Upload de documentos para tarefas
+- Geração automatizada de projetos via IA
+- Listagem de projetos
+- Visualização detalhada de projetos
+- Exclusão de projetos
+
+#### Interfaces:
+
+- Checklist de tarefas com status de conclusão
+- Sistema de upload de arquivos com validação
+- Modal de confirmação para geração de projetos
+- Tabela de projetos com status e ações
+- Tela de detalhamento do projeto com opção de download
+- Modal de confirmação para exclusão
+
+#### Integrações:
+
+- Sistema de IA para geração automatizada de projetos
+- Armazenamento seguro de documentos
+- Vínculo com módulo de oportunidades e consultoria
+
+## Módulo Administrativo
+
+Responsável pela gestão geral da plataforma.
+
+#### Funcionalidades:
+
+- Gerenciamento de usuários
+- Monitoramento das atividades
+- Configuração de parâmetros do sistema
+
+#### Interfaces:
+
+- Dashboard administrativo
+- Painel de controle de usuários
+- Configurações do sistema
+
+#### Integrações:
+
+- Integração com todos os outros módulos da plataforma
+- Sistema de logs e auditoria
