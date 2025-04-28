@@ -23,7 +23,7 @@ Este módulo é responsável pelo gerenciamento das contas de usuários na plata
 
 #### Padrões de Projeto Utilizados:
 
-- Proxy: 
+- Proxy: Utilizado para controlar o acesso ao serviço de autenticação e gerenciamento de usuários, permitindo adicionar camadas de segurança, como validações adicionais, limitação de requisições e cache de dados temporários sem modificar diretamente o serviço original. O proxy atua como um intermediário entre a interface do usuário e os serviços reais, garantindo maior controle e proteção das operações sensíveis.
 
 ## Módulo de Gestão de Produtos
 
