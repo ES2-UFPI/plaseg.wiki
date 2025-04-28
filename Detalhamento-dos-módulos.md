@@ -152,7 +152,7 @@ Gerencia o processo de criação, acompanhamento e submissão de projetos.
 
 #### Integrações:
 
-- Sistema de IA para geração automatizada de projetos
+- Sistema de IA para geração automatizada de projetos (n8n).
 - Armazenamento seguro de documentos
 - Vínculo com módulo de oportunidades e consultoria
 
