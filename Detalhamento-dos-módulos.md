@@ -1,5 +1,4 @@
 ## Módulo de Gerenciamento de Usuários
--
 
 Este módulo é responsável pelo gerenciamento das contas de usuários na plataforma.
 
