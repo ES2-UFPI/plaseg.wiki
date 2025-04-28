@@ -25,7 +25,7 @@ Este módulo é responsável pelo gerenciamento das contas de usuários na plata
 
 - Proxy: 
 
-### Módulo de Gestão de Produtos
+## Módulo de Gestão de Produtos
 
 Este módulo gerencia o cadastro e controle de produtos no sistema, tanto produtos gerais quanto produtos específicos das empresas.
 
