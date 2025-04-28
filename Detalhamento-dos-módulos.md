@@ -124,6 +124,10 @@ Gerencia a contratação de consultores por municípios para auxílio em projeto
 - Vínculo com o módulo de projetos
 - Sistema de comunicação entre município e consultor
 
+#### Padrões de Projeto Utilizados:
+
+- 
+
 ## Módulo de Projetos
 
 Gerencia o processo de criação, acompanhamento e submissão de projetos.
@@ -152,6 +156,10 @@ Gerencia o processo de criação, acompanhamento e submissão de projetos.
 - Armazenamento seguro de documentos
 - Vínculo com módulo de oportunidades e consultoria
 
+#### Padrões de Projeto Utilizados:
+
+- 
+
 ## Módulo Administrativo
 
 Responsável pela gestão geral da plataforma.
@@ -172,3 +180,7 @@ Responsável pela gestão geral da plataforma.
 
 - Integração com todos os outros módulos da plataforma
 - Sistema de logs e auditoria
+
+#### Padrões de Projeto Utilizados:
+
+- 
