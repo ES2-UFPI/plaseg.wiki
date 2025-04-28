@@ -20,3 +20,7 @@ Este módulo é responsável pelo gerenciamento das contas de usuários na plata
 
 - Sistema de envio de e-mails para recuperação de senha
 - Mecanismo de autenticação com geração de tokens
+
+#### Padrões de Projeto Utilizados:
+
+- Proxy: 
