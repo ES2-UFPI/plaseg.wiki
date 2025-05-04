@@ -4,7 +4,7 @@
 2. [Configurando o Ambiente para Rodar JavaScript](#configurando-o-ambiente-para-rodar-javascript)
 3. [Gerenciando Backlog, issues, commits e pull requests no GitHub](#gerenciando-backlog-issues-commits-e-pull-requests-no-github)
 4. [Introdução ao NodeJS](#introdução-ao-nodejs)
-5. [Arquitetura Limpa](#arquitetura-limpa)
+5. [Arquitetura Limpa](#arquitetura-limpa-para-apis-rest)
 
 ## Introdução
 
