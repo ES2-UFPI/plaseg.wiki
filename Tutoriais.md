@@ -82,7 +82,7 @@ Após isso, o ambiente está pronto para rodar tanto a aplicação backend com N
 
 ## Gerenciando Backlog, issues, commits e pull requests no GitHub
 
-## Backlog
+### Backlog
 
 O GitHub oferece uma funcionalidade muito importante no gerenciamento de tarefas, controle de versão, bugs, etc, que são os backlogs.
 
@@ -96,7 +96,7 @@ A tela principal de um projeto geralmente é como essa abaixo (se ele for do tip
 
 Ao criarmos as issues (que é basicamente a nomenclatura para tarefas no GitHub), seguiremos sempre um padrão de nomenclatura, que consistem em descrever de forma clara e breve a tarefa a ser realizada (funcionalidade, bug, etc), por exemplo: Adicionar arquivo readme na raíz do projeto.
 
-## Branches
+### Branches
 
 Após isso, clicaremos em "Create a branch", para criar uma branch com o nome da tarefa quase que automaticamente. Isso vai ser importante pois as alterações no código devem ser feitas em branches separadas da main.
 
@@ -107,7 +107,7 @@ O nome da branch será algo como `[número da issue]-adicionar-arquivo-readme-na
 git fetch origin
 git checkout task-1-adicionar-arquivo-readme-na-raíz-do-projeto
 ```
-## Commits
+### Commits
 
 Após as alterações serem feitas, a mensagem de commit escrita também deve ser padronizada, como:
 ```bash
@@ -116,7 +116,7 @@ git commit -m "feat: arquivo readme adicionado a raiz do projeto. closes #10"
 
 Esse padrão segue os [padrões de commit](https://medium.com/linkapi-solutions/conventional-commits-pattern-3778d1a1e657), e uso da flag **closes**, segue o padrão de automação do GitHub para [conectar um commit, pull request com uma issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue).
 
-## Pull Requests
+### Pull Requests
 
 Após isso, basta criar o pull request no GitHub e colocar alguém como revisor para revisar e fechar a issue.
 
