@@ -123,6 +123,68 @@ Após isso, basta criar o pull request no GitHub e colocar alguém como revisor 
 
 ## Introdução ao Node.js
 
+### O que é Node.js
+
+Node.js é um runtime JavaScript que permite executar código JavaScript fora do navegador. Ele utiliza o motor V8 do Google Chrome para executar JavaScript no servidor, possibilitando a criação de aplicações de backend.
+
+### Como criar APIs com Node.js
+
+![api-rest](https://github.com/user-attachments/assets/dc3180ca-1827-498d-b006-7034822dd1d6)
+
+Na imagem acima vemos uma stack (conjunto de tecnologias) que é construída com base no Node.js para construir APIs REST. O Node.js permite que usemos o npm (ou pnpm) para instalar bibliotecas com **typescript** para escrever código em TypeScript e **fastify**, que será o micro-framework utilizado para montar a estrutura do backend da aplicação. O fastify é interessante pois permite uma fácil integração com o **Swagger**, que vai servir para documentar as rotas dessa API, e também permite uma fácil integração com o **JWT** (Json Web Token), que é um padrão de autenticação global; além disso, o fastify permite uma fácil integração com o **PrismaORM**, para gerenciar operações no banco de dados, que por sua vez possui uma simples integração com bancos de dados SQL como o **PostgreSQL**.
+
+### Criando sua primeira API com Node.js e Fastify
+
+Na raíz do seu terminal, digite:
+
+```bash
+mkdir fastify-api
+cd fastify-api
+```
+
+Agora inicie um projeto com TypeScript usando:
+
+```bash
+pnpm init -y
+```
+
+Agora, instale as dependências necessárias para rodar a aplicação:
+
+```bash
+pnpm add fastify
+pnpm add typescript @types/node tsx -D
+```
+
+Agora, na raíz do projeto crie um arquivo `server.ts` como o seguinte código:
+
+```bash
+import Fastify from 'fastify'
+
+const app = Fastify()
+
+// Rota GET /products
+app.get('/products', async (request, reply) => {
+  return {
+    products: [
+      { id: 1, name: 'Notebook', price: 2500 },
+      { id: 2, name: 'Mouse', price: 50 },
+      { id: 3, name: 'Teclado', price: 150 },
+    ]
+  }
+})
+
+// Inicia o servidor
+app.listen({ port: 3333 }, (err) => {
+  if (err) {
+    console.error(err)
+    process.exit(1)
+  }
+  console.log('Servidor rodando em http://localhost:3333')
+})
+```
+
+Ao abrir a url http://localhost:3333 no seu navegador você verá algo como:
+
 ## Arquitetura Limpa para APIs REST
 
 ## Aplicação Node.js
