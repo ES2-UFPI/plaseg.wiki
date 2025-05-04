@@ -148,42 +148,44 @@ Agora inicie um projeto com TypeScript usando:
 pnpm init -y
 ```
 
-Agora, instale as dependências necessárias para rodar a aplicação:
+Agora, instale (usando pnpm install ou pnpm add) as dependências necessárias para rodar a aplicação:
 
 ```bash
 pnpm add fastify
 pnpm add typescript @types/node tsx -D
 ```
 
-Agora, na raíz do projeto crie um arquivo `server.ts` como o seguinte código:
+Ao usar TypeScript com Node.js, o `@types/node` é essencial para ter o suporte completo de tipagem, melhorando a experiência de desenvolvimento e reduzindo erros potenciais relacionados a tipos incompatíveis. A flag `-D` (ou sua forma completa `--save-dev`) quando usada com gerenciadores de pacotes como npm, yarn ou pnpm, indica que o pacote está sendo instalado como uma dependência de desenvolvimento.
 
-```bash
-import Fastify from 'fastify'
+Agora, na raíz do projeto crie um arquivo `server.ts` com o seguinte código:
 
-const app = Fastify()
+```typescript
+import fastify from "fastify";
 
-// Rota GET /products
-app.get('/products', async (request, reply) => {
-  return {
-    products: [
-      { id: 1, name: 'Notebook', price: 2500 },
-      { id: 2, name: 'Mouse', price: 50 },
-      { id: 3, name: 'Teclado', price: 150 },
-    ]
-  }
-})
+export const app = fastify();
 
-// Inicia o servidor
-app.listen({ port: 3333 }, (err) => {
-  if (err) {
-    console.error(err)
-    process.exit(1)
-  }
-  console.log('Servidor rodando em http://localhost:3333')
-})
+app.get("/products", async (_, reply) => {
+	return reply.send({
+		products: [
+			{ id: 1, name: "Notebook", price: 2500 },
+			{ id: 2, name: "Mouse", price: 50 },
+			{ id: 3, name: "Teclado", price: 150 },
+		],
+	});
+});
+
+try {
+	app.listen({ port: 3333, host: "0.0.0.0" });
+	console.log(`HTTP server running at PORT 3333`);
+} catch (err) {
+	app.log.error(err);
+	process.exit(1);
+}
 ```
 
-Ao abrir a url http://localhost:3333 no seu navegador você verá algo como:
+Ao abrir a url http://localhost:3333/products no seu navegador você verá algo como:
+
+![image](https://github.com/user-attachments/assets/3e9ff58a-ca6c-4ff8-be47-a210ac4c3899)
 
 ## Arquitetura Limpa para APIs REST
 
