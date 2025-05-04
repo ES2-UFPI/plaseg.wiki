@@ -96,6 +96,8 @@ A tela principal de um projeto geralmente é como essa abaixo (se ele for do tip
 
 Ao criarmos as issues (que é basicamente a nomenclatura para tarefas no GitHub), seguiremos sempre um padrão de nomenclatura, que consistem em descrever de forma clara e breve a tarefa a ser realizada (funcionalidade, bug, etc), por exemplo: Adicionar arquivo readme na raíz do projeto.
 
+## Branches
+
 Após isso, clicaremos em "Create a branch", para criar uma branch com o nome da tarefa quase que automaticamente. Isso vai ser importante pois as alterações no código devem ser feitas em branches separadas da main.
 
 ![Captura de tela 2025-05-04 130050](https://github.com/user-attachments/assets/a5a02d0a-a13d-48be-a909-b6582e8ffee8)
@@ -105,6 +107,7 @@ O nome da branch será algo como `[número da issue]-adicionar-arquivo-readme-na
 git fetch origin
 git checkout task-1-adicionar-arquivo-readme-na-raíz-do-projeto
 ```
+## Commits
 
 Após as alterações serem feitas, a mensagem de commit escrita também deve ser padronizada, como:
 ```bash
@@ -112,6 +115,8 @@ git commit -m "feat: arquivo readme adicionado a raiz do projeto. closes #10"
 ```
 
 Esse padrão segue os [padrões de commit](https://medium.com/linkapi-solutions/conventional-commits-pattern-3778d1a1e657), e uso da flag **closes**, segue o padrão de automação do GitHub para [conectar um commit, pull request com uma issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue).
+
+## Pull Requests
 
 Após isso, basta criar o pull request no GitHub e colocar alguém como revisor para revisar e fechar a issue.
 
