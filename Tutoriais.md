@@ -1,4 +1,4 @@
-### Índice
+## Índice
 
 1. [Introdução(#introducao)
 2. [Configurando o Ambiente Para Rodar JavaScript](#configurando-o-ambiente-para-rodar-javascript)
