@@ -1,3 +1,9 @@
+### Índice
+
+1. [Introdução(#introducao)
+2. [Configurando o Ambiente Para Rodar JavaScript](#configurando-o-ambiente-para-rodar-javascript)
+3. [Gerenciando Backlog, issues, commits e pull requests no GitHub](#gerenciando-backlog-issues-commits-e-pull-requests-no-github)
+
 ## Introdução
 
 Nesta página, estão disponíveis os tutorais para alinhamento das equipes, tais como:
@@ -11,11 +17,6 @@ Os tutoriais estarão disponíveis nos links logo abaixo e também em texto ao d
 
 - Configurando ambiente, git e GitHub: https://youtu.be/qz3rzKueHs4?si=5_reB9HRiY97BBEW
 - Introdução ao Node.js e Arquitetura Limpa para APIs: https://youtu.be/FOhUD7J1Ag4?si=02kqBqDDtyDkWJcn
-
-### Índice
-
-1. [Configurando o Ambiente Para Rodar JavaScript](#configurando-o-ambiente-para-rodar-javascript)
-2. [Gerenciando Backlog, issues, commits e pull requests no GitHub](#gerenciando-backlog-issues-commits-e-pull-requests-no-github)
 
 ## Configurando o Ambiente Para Rodar JavaScript
 
