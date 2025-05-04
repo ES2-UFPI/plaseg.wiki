@@ -15,6 +15,7 @@ Os tutoriais estarão disponíveis nos links logo abaixo e também em texto ao d
 ### Índice
 
 1. [Configurando o Ambiente Para Rodar JavaScript](#configurando-o-ambiente-para-rodar-javascript)
+2. [Gerenciando Backlog, issues, commits e pull requests no GitHub](#gerenciando-backlog-issues-commits-e-pull-requests-no-github)
 
 ## Configurando o Ambiente Para Rodar JavaScript
 
@@ -22,7 +23,7 @@ Os tutoriais estarão disponíveis nos links logo abaixo e também em texto ao d
 
 Para executar as aplicações que usaremos no projeto, será necessário ter o Node.js instalado na máquina. Ele pode ser instalado em [link](https://nodejs.org/pt).
 
-Após instalar o Node.js na sua máquina, você poderá utilizar alguns comandos que confirmarão que ele foi corretamente instalado. Primeiro, abra o seu terminal (recomendo utilizar o Windows Terminal) e digite:
+Após instalar o Node.js na sua máquina, você poderá utilizar alguns comandos que confirmarão que ele foi corretamente instalado. Primeiro, abra o seu terminal (recomendo utilizar o [Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?hl=pt-BR&gl=BR)) e digite:
 ```bash
 node -v
 ```
@@ -67,7 +68,7 @@ Para trocar de versão, basta utilizar `nvm use [número inicial da versão dese
 nvm use 20.18.1
 ```
 
-Agora tendo a versão do Node instalada, o que vem junto ao node é o `npm`, que é um gerenciador de pacotes para JavaScript, assim com o pip do python, ou seja, todas as bibliotecas do JavaScript estão no [npm](https://www.npmjs.com/); No entanto, é recomendado que se instale o `pnpm`, que funciona da mesma maneira que o `npm`, só que muito mais rápido e performático, pois ele funciona como um sistema de cash, em que ele salva downloads de bibliotecas anteriores em cash, acelerando as próximas instalações. Para instalar `pnpm`, use:
+Agora tendo a versão do Node instalada, o que vem junto ao node é o **npm**, que é um gerenciador de pacotes para JavaScript, assim com o pip do python, ou seja, todas as bibliotecas do JavaScript estão no [npm](https://www.npmjs.com/); No entanto, é recomendado que se instale o **pnpm**, que funciona da mesma maneira que o **npm**, só que muito mais rápido e performático, pois ele funciona como um sistema de cash, em que ele salva downloads de bibliotecas anteriores em cash, acelerando as próximas instalações. Para instalar **pnpm**, use:
 ```bash
 npm install pnpm
 ```
@@ -80,6 +81,39 @@ Após isso é só verificar a versão do `pnpm` com `pnpm -v`, e o que deve ser 
 Após isso, o ambiente está pronto para rodar tanto a aplicação backend com Node.js, quanto a aplicação frontend com ReactJS.
 
 ## Gerenciando Backlog, issues, commits e pull requests no GitHub
+
+## Backlog
+
+O GitHub oferece uma funcionalidade muito importante no gerenciamento de tarefas, controle de versão, bugs, etc, que são os backlogs.
+
+Na página de um repositório, indo na aba **Projects** você pode visualizar os projetos associados ao seu repositório; pode conectar o repositório com algum projeto ou criar um novo projeto do zero.
+
+![image](https://github.com/user-attachments/assets/d088c1c7-8ded-4c47-a73a-6b9e400af8b3)
+
+A tela principal de um projeto geralmente é como essa abaixo (se ele for do tipo quadro de atividades):
+
+![image](https://github.com/user-attachments/assets/8acf9b14-f313-43eb-b98c-8c7373df84d8)
+
+Ao criarmos as issues (que é basicamente a nomenclatura para tarefas no GitHub), seguiremos sempre um padrão de nomenclatura, que consistem em descrever de forma clara e breve a tarefa a ser realizada (funcionalidade, bug, etc), por exemplo: Adicionar arquivo readme na raíz do projeto.
+
+Após isso, clicaremos em "Create a branch", para criar uma branch com o nome da tarefa quase que automaticamente. Isso vai ser importante pois as alterações no código devem ser feitas em branches separadas da main.
+
+![Captura de tela 2025-05-04 130050](https://github.com/user-attachments/assets/a5a02d0a-a13d-48be-a909-b6582e8ffee8)
+
+O nome da branch será algo como `[número da issue]-adicionar-arquivo-readme-na-raiz-do-projeto`. Vamos considerar aqui que o número seja #10, então termos que acessar essa branch na nossa máquina usando
+```bash
+git fetch origin
+git checkout task-1-adicionar-arquivo-readme-na-raíz-do-projeto
+```
+
+Após as alterações serem feitas, a mensagem de commit escrita também deve ser padronizada, como:
+```bash
+git commit -m "feat: arquivo readme adicionado a raiz do projeto. closes #10"
+```
+
+Esse padrão segue os [padrões de commit](https://medium.com/linkapi-solutions/conventional-commits-pattern-3778d1a1e657), e uso da flag **closes**, segue o padrão de automação do GitHub para [conectar um commit, pull request com uma issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue).
+
+Após isso, basta criar o pull request no GitHub e colocar alguém como revisor para revisar e fechar a issue.
 
 ## Introdução ao Node.js
 
