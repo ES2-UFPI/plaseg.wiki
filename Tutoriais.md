@@ -1,6 +1,6 @@
 ## Índice
 
-1. [Introdução(#introducao)
+1. [Introdução](#introducao)
 2. [Configurando o Ambiente Para Rodar JavaScript](#configurando-o-ambiente-para-rodar-javascript)
 3. [Gerenciando Backlog, issues, commits e pull requests no GitHub](#gerenciando-backlog-issues-commits-e-pull-requests-no-github)
 
