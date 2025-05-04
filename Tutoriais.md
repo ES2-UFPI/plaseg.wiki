@@ -4,7 +4,7 @@
 2. [Configurando o Ambiente para Rodar JavaScript](#configurando-o-ambiente-para-rodar-javascript)
 3. [Gerenciando Backlog, issues, commits e pull requests no GitHub](#gerenciando-backlog-issues-commits-e-pull-requests-no-github)
 4. [Introdução ao NodeJS](#introdução-ao-nodejs)
-5. [Arquitetura Limpa](#arquitetura-limpa-para-apis-rest)
+5. [Arquitetura Limpa em APIs REST](#arquitetura-limpa-em-apis-rest)
 
 ## Introdução
 
@@ -189,7 +189,7 @@ Ao abrir a url http://localhost:3333/products no seu navegador você verá algo 
 
 ![image](https://github.com/user-attachments/assets/3e9ff58a-ca6c-4ff8-be47-a210ac4c3899)
 
-## Arquitetura Limpa para APIs REST
+## Arquitetura Limpa em APIs REST
 
 A Arquitetura Limpa (Clean Architecture) é um padrão de design que organiza o código em camadas concêntricas, onde as regras de dependência apontam para dentro, com as entidades no centro. Ela separa claramente as regras de negócio (entities e use cases) da infraestrutura externa (controllers, gateways e frameworks). Esta separação é fundamental para APIs escaláveis pois permite que mudanças em camadas externas (como banco de dados ou frameworks) não afetem o núcleo da aplicação, facilitando testes isolados, manutenção contínua e evolução do sistema sem comprometer sua estabilidade ou desempenho ao longo do tempo.
 
