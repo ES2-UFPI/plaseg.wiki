@@ -202,3 +202,84 @@ Na imagem abaixo, está um exemplo de como utilizaremos a arquitetura limpa para
 ## Testes unitários e ponta-a-ponta na API
 
 ## Introdução ao ReactJS
+
+ReactJS é uma biblioteca JavaScript desenvolvida pelo Facebook para a construção de interfaces de usuário (UI), especialmente em aplicações web de página única (SPA - _Single Page Applications_). Ele facilita a criação de componentes reutilizáveis e a atualização eficiente da interface conforme os dados mudam, tornando o desenvolvimento mais modular e produtivo.
+
+Para mais informações sobre como os exemplos e as configurações foram implementadas, acessar ao link que explica passo a passo do tutorial em vídeo: [Tutorial React](https://drive.google.com/file/d/1zcxuCOqFDSW4WjyPMPrisfDG3cdpY8dC/view?usp=sharing)
+
+### Como criar projeto com ReactJS
+
+Para iniciar um projeto em ReactJS, uma das formas mais recomendadas é utilizar o Vite, uma ferramenta de build rápida, com suporte nativo ao TypeScript e ao React.
+
+```bash
+npm create vite@latest nome-do-projeto
+```
+
+Esse comando cria um novo projeto com o Vite, perguntando o framework (React) e linguagem (TypeScript) que serão utilizadas.
+
+Em seguida, digite:
+
+```bash
+cd nome-do-projeto
+npm install
+npm dev
+```
+
+Essa sequência de comandos entra na pasta do projeto criado, instala as dependências (como React, Vite, etc) e inicia o servidor de desenvolvimento local, com recarregamento automático no navegador.
+
+No final, o terminal irá retornar algo como http://localhost:5173/, que é onde o projeto poderá ser visualizado.
+
+Em seguida, acesse a pasta do projeto recém-criado e abra-a no Visual Studio Code com os seguintes comandos no terminal:
+
+```bash
+cd nome-do-projeto
+code .
+```
+
+### Estrutura básica de um projeto React
+
+Ao entrarmos na pasta através do VSCode, temos a estrutura inicial do projeto,, que conterá uma pasta src/ com arquivos como:
+* **main.tsx**: ponto de entrada da aplicação.
+* **App.tsx**: componente principal da aplicação.
+* **App.css**: estilos específicos do componente App.
+* **index.css**: estilos globais da aplicação.
+
+### Exemplos Práticos
+
+Segue na seção abaixo exemplos desenvolvidos com React para demonstrar seus principais recurso
+
+### Exemplo 1: Hello World com TypeScript
+
+O primeiro exemplo ilustra como manipular o estado e lidar com entradas do usuário de maneira eficiente no React com TypeScript.
+
+Código: [Olá, Visitante!](https://pastebin.com/9kFHemJX)
+
+Ao analisar a implementação, temos um aplicativo simples com TypeScript e React. Ele usa o hook `useState` para controlar o estado de um nome, que inicialmente é "Visitante". Quando o usuário digita no campo de entrada, o valor de name é atualizado e refletido na tela. Isso permite uma interação básica com o usuário, onde o nome exibido na página é alterado conforme a digitação
+
+### Exemplo 2: Lista de Tarefas com Armazenamento Local
+
+O segundo exemplo mostra como manipular o estado e persistir dados de forma simples, utilizando o `localStorage` para salvar a lista de tarefas.
+
+Código: [Persistência Local](https://pastebin.com/uTxFDRfC)
+
+A implementação  mostra uma Lista de Tarefas que utiliza o `localStorage` do navegador para persistir as tarefas mesmo após a recarga da página. As tarefas são armazenadas em um estado (tasks), que é inicializado com dados do `localStorage `quando o componente é montado, através do hook `useEffect`.
+
+Quando o usuário adiciona uma nova tarefa, a função addTask a insere no estado e a salva no `localStorage`. Outra função, `toggleComplete`, marca as tarefas como concluídas ou não concluídas ao clicar nelas, alterando seu estilo (exibindo ou não uma linha riscada). 
+
+### Exemplo 3: Comunicação com API
+
+O terceiro exemplo demonstra como integrar um componente React com uma API externa de maneira eficiente e como atualizar dinamicamente a interface com os dados obtidos.
+
+Código: [Comunicação com API](https://pastebin.com/60v9ww0a)
+
+Na implementação, o foco está em consumir dados de uma API externa usando Axios, que é uma biblioteca para fazer requisições HTTP de forma mais simples e legível que o fetch nativo. Para isso, é necessário primeiro instalar o Axios com um comando para adicionar a dependência ao projeto, permitindo importá-la e utilizá-la para realizar requisições.
+
+```bash
+npm install axios
+```
+
+Por fim, usamos o hook `useEffect` para disparar a função `fetchUsers` assim que o componente é montado. Essa função faz uma requisição GET à URL de uma API pública e, ao obter a resposta, atualiza o estado users com os dados recebidos. Esses dados são então renderizados na tela em forma de lista. 
+
+### Conclusão
+
+Neste tutorial, exploramos os fundamentos do ReactJS por meio de três exemplos práticos: um componente básico com manipulação de estado, uma lista de tarefas com persistência de dados no navegador, e uma integração com API para exibir e cadastrar usuários. Cada exemplo abordou aspectos importantes do desenvolvimento com React, como uso de hooks (`useState`, `useEffect`), boas práticas de estruturação de componentes, manipulação de entradas e consumo de dados externos. A combinação desses recursos mostra o potencial do React para construir aplicações modernas, interativas e escaláveis. 
