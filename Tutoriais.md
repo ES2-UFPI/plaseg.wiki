@@ -246,7 +246,7 @@ Ao entrarmos na pasta através do VSCode, temos a estrutura inicial do projeto,,
 
 ### Exemplos Práticos
 
-Segue na seção abaixo exemplos desenvolvidos com React para demonstrar seus principais recurso
+Nessa seção, apresentaremos os exemplos desenvolvidos com React, demonstrando seus principais recursos e funcionalidades.
 
 ### Exemplo 1: Hello World com TypeScript
 
