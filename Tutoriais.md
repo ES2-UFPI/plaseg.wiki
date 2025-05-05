@@ -200,6 +200,115 @@ Na imagem abaixo, está um exemplo de como utilizaremos a arquitetura limpa para
 ## Aplicação Node.js
 
 ## Testes unitários e ponta-a-ponta na API
+Para executar os testes em nossa aplicação, precisamos entender os dois tipos principais de testes que utilizamos: testes unitários e testes end-to-end (e2e).
+
+Disponível em: [Tutorial Testes](https://drive.google.com/file/d/1VlC3IqnBaHUfV3RmtB6kLUBXo8emfYBO/view?usp=drive_link)
+### Testes Unitários
+
+Os testes unitários são identificados pelos arquivos que terminam em `.spec.ts` ou `.test.ts`. Eles testam componentes isolados da aplicação.
+
+### Estrutura dos Testes Unitários
+
+1. **Value Objects** (`.test.ts`):
+   - `email.test.ts`: Testa a validação de emails
+   - `role.test.ts`: Testa a criação de roles (ADMIN/MEMBER)
+
+2. **Use Cases** (`.spec.ts`):
+   - `sign-up.spec.ts`: Testa o registro de usuários
+   - `sign-in.spec.ts`: Testa a autenticação
+   - `get-profile.spec.ts`: Testa a obtenção de perfil
+
+### Executando Testes Unitários
+
+Para executar os testes unitários, use o comando:
+
+```bash
+pnpm test
+```
+
+### Testes End-to-End (E2E)
+
+Os testes e2e são identificados por arquivos que contêm `e2e` no nome (`.e2e-spec.ts`). Eles testam o fluxo completo da aplicação.
+
+### Estrutura dos Testes E2E
+
+1. **Controllers de Autenticação**:
+   - `sign-up.controller.e2e-spec.ts`: Testa o fluxo de registro
+   - `sign-in.controller.e2e-spec.ts`: Testa o fluxo de login
+   - `get-profile.controller.e2e-spec.ts`: Testa o fluxo de perfil
+
+### Executando Testes E2E
+
+Para executar os testes e2e, use o comando(é necessário estar com o banco ativo, portanto esteja com o docker aberto):
+
+```bash
+docker compose up
+pnpm test:e2e
+```
+
+### Exemplo de Teste Unitário
+
+```typescript
+import { describe, it, expect } from "vitest";
+import { Email } from "./email";
+
+describe("Email Value Object", () => {
+  it("should create a valid email", () => {
+    const email = Email.create("test@example.com");
+    expect(email.toString()).toBe("test@example.com");
+  });
+
+  it("should throw error for invalid email format", () => {
+    expect(() => Email.create("invalid-email")).toThrow("Invalid email format");
+  });
+});
+```
+
+### Exemplo de Teste E2E
+
+```typescript
+import request from "supertest";
+import { describe, it, expect } from "vitest";
+import { buildApp } from "../../app";
+
+describe("Sign Up (e2e)", () => {
+  it("should be able to register", async () => {
+    const response = await request(app.server)
+      .post("/auth/sign-up")
+      .send({
+        name: "Acme",
+        email: "acme@gmail.com",
+        password: "00000000",
+      });
+
+    expect(response.statusCode).toEqual(201);
+  });
+});
+```
+
+## Boas Práticas
+
+1. **Testes Unitários**:
+   - Teste um componente por vez
+   - Use mocks para dependências externas
+   - Teste casos de sucesso e erro
+   - Mantenha os testes simples e focados
+
+2. **Testes E2E**:
+   - Teste fluxos completos
+   - Verifique respostas HTTP
+   - Teste integração com banco de dados
+   - Limpe dados de teste após cada teste
+
+### Cobertura de Testes
+
+Para verificar a cobertura de testes:
+
+```bash
+pnpm test:cov
+```
+
+Isso gerará um relatório mostrando a porcentagem de código coberta por testes.
 
 ## Introdução ao ReactJS
 
