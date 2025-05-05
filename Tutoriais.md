@@ -286,7 +286,7 @@ describe("Sign Up (e2e)", () => {
 });
 ```
 
-## Boas Práticas
+### Boas Práticas
 
 1. **Testes Unitários**:
    - Teste um componente por vez
