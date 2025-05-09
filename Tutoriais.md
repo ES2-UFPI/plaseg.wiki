@@ -1,10 +1,13 @@
 ## Índice
 
-1. [Introdução](#introducao)
-2. [Configurando o Ambiente para Rodar JavaScript](#configurando-o-ambiente-para-rodar-javascript)
-3. [Gerenciando Backlog, issues, commits e pull requests no GitHub](#gerenciando-backlog-issues-commits-e-pull-requests-no-github)
-4. [Introdução ao NodeJS](#introdução-ao-nodejs)
-5. [Arquitetura Limpa em APIs REST](#arquitetura-limpa-em-apis-rest)
+1. [Introdução](#introducao)  
+2. [Configurando o Ambiente para Rodar JavaScript](#configurando-o-ambiente-para-rodar-javascript)  
+3. [Gerenciando Backlog, issues, commits e pull requests no GitHub](#gerenciando-backlog-issues-commits-e-pull-requests-no-github)  
+4. [Introdução ao NodeJS](#introdução-ao-nodejs)  
+5. [Arquitetura Limpa em APIs REST](#arquitetura-limpa-em-apis-rest)  
+6. [Aplicação Node.js](#aplicação-nodejs)  
+7. [Testes unitários e ponta-a-ponta na API](#testes-unitários-e-ponta-a-ponta-na-api)  
+8. [Introdução ao ReactJS](#introdução-ao-reactjs)
 
 ## Introdução
 
