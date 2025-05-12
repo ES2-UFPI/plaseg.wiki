@@ -18,18 +18,20 @@
 ## Informações do Sprint
 | Descrição | Valor |
 |:--- |:--- |
-| Data de Início | DD/MM/AAAA |
-| Data de Término | DD/MM/AAAA |
+| Data de Início | 13/05/2025 |
+| Data de Término | 27/05/2025 |
 | Total de Pontos | X |
-| Duração | Y dias |
-| Líder | Nome do Líder |
+| Duração | 14 dias |
+| Líder | [Izaías Lima](https://github.com/izaiasmorais) |
 
 ## Papéis
 | Papel | Nome |
 |:---|:---|
-| Desenvolvedor e Avaliador | Desenvolvedor 1 |
-| Desenvolvedor e Avaliador | Desenvolvedor 2 |
-| Desenvolvedor e Avaliador | Desenvolvedor 3 |
+| Desenvolvedora e Avaliadora | [Allycia Rocha](https://github.com/allyciaroxha) |
+| Desenvolvedor e Avaliador | [Jailson Zarur](https://github.com/jailsonzarur) |
+| Desenvolvedor e Avaliador | [Izaías Lima](https://github.com/izaiasmorais) |
+| Desenvolvedor e Avaliador | [Thales Rodrigues](https://github.com/thalesapenas) |
+
 
 ## História Planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável | Finalizada |
