@@ -15,3 +15,4 @@ A PlaSeg é a primeira plataforma digital do Brasil voltada para ajudar estados 
 
 - Especificação de Requisitos de Software: [ESR - PlaSeg](https://drive.google.com/file/d/1NyBaZHN4iPTwJpMHDbcfHa6kS0-kuEV0/view?usp=sharing)
 - Backlog de Atividades: [Backlog - PlaSeg](https://github.com/orgs/ES2-UFPI/projects/61)
+- Plano de Iterações: [Sprint Planning - PlaSeg](https://github.com/ES2-UFPI/plaseg/wiki/Plano-de-itera%C3%A7%C3%B5es)
