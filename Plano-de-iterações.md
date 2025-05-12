@@ -36,19 +36,19 @@
 ## História Planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável | Finalizada |
 |:---|:---|:---|:--- |:---|:---|
-| Autenticação | Implementar cadastro de usuário | [#1](https://github.com/org/repo/issues/1) | 5 | | <ul><li>[ ] Não</li></ul> |
-| Autenticação | Implementar busca de perfil do usuário | [#2](https://github.com/org/repo/issues/2) | 3 | | <ul><li>[ ] Não</li></ul> |
-| Autenticação | Implementar autenticação do usuário | [#3](https://github.com/org/repo/issues/3) | 8 | | <ul><li>[ ] Não</li></ul> |
-| Municípios | Implementar cadastro de município | [#4](https://github.com/org/repo/issues/4) | 5 | | <ul><li>[ ] Não</li></ul> |
-| Municípios | Implementar busca de município | [#5](https://github.com/org/repo/issues/5) | 3 | | <ul><li>[ ] Não</li></ul> |
-| Oportunidades | Implementar criação de oportunidade | [#6](https://github.com/org/repo/issues/6) | 8 | | <ul><li>[ ] Não</li></ul> |
-| Oportunidades | Implementar busca de oportunidades | [#7](https://github.com/org/repo/issues/7) | 5 | | <ul><li>[ ] Não</li></ul> |
-| Oportunidades | Implementar busca de oportunidade por ID | [#8](https://github.com/org/repo/issues/8) | 3 | | <ul><li>[ ] Não</li></ul> |
-| Oportunidades | Implementar edição de oportunidade | [#9](https://github.com/org/repo/issues/9) | 5 | | <ul><li>[ ] Não</li></ul> |
-| Tipos | Implementar criação de tipos | [#10](https://github.com/org/repo/issues/10) | 5 | | <ul><li>[ ] Não</li></ul> |
+| Autenticação | Implementar cadastro de usuário | [#1](https://github.com/ES2-UFPI/plaseg/issues/1) | 5 | | <ul><li>[ ] Não</li></ul> |
+| Autenticação | Implementar busca de perfil do usuário | [#2](https://github.com/ES2-UFPI/plaseg/issues/2) | 3 | | <ul><li>[ ] Não</li></ul> |
+| Autenticação | Implementar autenticação do usuário | [#3](https://github.com/ES2-UFPI/plaseg/issues/3) | 8 | | <ul><li>[ ] Não</li></ul> |
+| Municípios | Implementar cadastro de município | [#4](https://github.com/ES2-UFPI/plaseg/issues/4) | 5 | | <ul><li>[ ] Não</li></ul> |
+| Municípios | Implementar busca de município | [#5](https://github.com/ES2-UFPI/plaseg/issues/5) | 3 | | <ul><li>[ ] Não</li></ul> |
+| Oportunidades | Implementar criação de oportunidade | [#6](https://github.com/ES2-UFPI/plaseg/issues/6) | 8 | | <ul><li>[ ] Não</li></ul> |
+| Oportunidades | Implementar busca de oportunidades | [#7](https://github.com/ES2-UFPI/plaseg/issues/7) | 5 | | <ul><li>[ ] Não</li></ul> |
+| Oportunidades | Implementar busca de oportunidade por ID | [#8](https://github.com/ES2-UFPI/plaseg/issues/8) | 3 | | <ul><li>[ ] Não</li></ul> |
+| Oportunidades | Implementar edição de oportunidade | [#9](https://github.com/ES2-UFPI/plaseg/issues/9) | 5 | | <ul><li>[ ] Não</li></ul> |
+| Tipos | Implementar criação de tipos | [#10](https://github.com/ES2-UFPI/plaseg/issues/10) | 5 | | <ul><li>[ ] Não</li></ul> |
 | Tipos | Implementar busca de tipos | [#11](https://github.com/org/repo/issues/11) | 3 | | <ul><li>[ ] Não</li></ul> |
-| Tipos | Implementar exclusão de tipos | [#12](https://github.com/org/repo/issues/12) | 3 | | <ul><li>[ ] Não</li></ul> |
-| Tipos | Implementar edição de tipos | [#13](https://github.com/org/repo/issues/13) | 5 | | <ul><li>[ ] Não</li></ul> |
+| Tipos | Implementar exclusão de tipos | [#12](https://github.com/ES2-UFPI/plaseg/issues/12) | 3 | | <ul><li>[ ] Não</li></ul> |
+| Tipos | Implementar edição de tipos | [#13](https://github.com/ES2-UFPI/plaseg/issues/13) | 5 | | <ul><li>[ ] Não</li></ul> |
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação |
