@@ -8,7 +8,7 @@
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator |
 | --- | --- | --- | ---|
-| DD/MM/AAAA | 0.1 | Sprint 1: Planejamento | Nome do Desenvolvedor |
+| 12/05/2025 | 0.1 | Sprint 1: Planejamento | [Thales Rodrigues](https://github.com/thalesapenas) |
 | DD/MM/AAAA | 0.2 | Sprint 1: Avaliação de Desempenho | Nome do Desenvolvedor |
 | DD/MM/AAAA | 0.3 | Sprint 1: Review e Retrospective | Nome do Desenvolvedor |
 | ... | ... | ... | ... |
@@ -20,7 +20,7 @@
 |:--- |:--- |
 | Data de Início | 13/05/2025 |
 | Data de Término | 27/05/2025 |
-| Total de Pontos | X |
+| Total de Pontos | 61 |
 | Duração | 14 dias |
 | Líder | [Izaías Lima](https://github.com/izaiasmorais) |
 
@@ -36,7 +36,19 @@
 ## História Planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável | Finalizada |
 |:---|:---|:---|:--- |:---|:---|
-Sistema de [Funcionalidade] | [Descrição da Tarefa] | [Issues relacionadas] | X | Desenvolvedor(es) | <ul><li>[x] Sim/Não</li></ul>
+| Autenticação | Implementar cadastro de usuário | [#1](https://github.com/org/repo/issues/1) | 5 | | <ul><li>[ ] Não</li></ul> |
+| Autenticação | Implementar busca de perfil do usuário | [#2](https://github.com/org/repo/issues/2) | 3 | | <ul><li>[ ] Não</li></ul> |
+| Autenticação | Implementar autenticação do usuário | [#3](https://github.com/org/repo/issues/3) | 8 | | <ul><li>[ ] Não</li></ul> |
+| Municípios | Implementar cadastro de município | [#4](https://github.com/org/repo/issues/4) | 5 | | <ul><li>[ ] Não</li></ul> |
+| Municípios | Implementar busca de município | [#5](https://github.com/org/repo/issues/5) | 3 | | <ul><li>[ ] Não</li></ul> |
+| Oportunidades | Implementar criação de oportunidade | [#6](https://github.com/org/repo/issues/6) | 8 | | <ul><li>[ ] Não</li></ul> |
+| Oportunidades | Implementar busca de oportunidades | [#7](https://github.com/org/repo/issues/7) | 5 | | <ul><li>[ ] Não</li></ul> |
+| Oportunidades | Implementar busca de oportunidade por ID | [#8](https://github.com/org/repo/issues/8) | 3 | | <ul><li>[ ] Não</li></ul> |
+| Oportunidades | Implementar edição de oportunidade | [#9](https://github.com/org/repo/issues/9) | 5 | | <ul><li>[ ] Não</li></ul> |
+| Tipos | Implementar criação de tipos | [#10](https://github.com/org/repo/issues/10) | 5 | | <ul><li>[ ] Não</li></ul> |
+| Tipos | Implementar busca de tipos | [#11](https://github.com/org/repo/issues/11) | 3 | | <ul><li>[ ] Não</li></ul> |
+| Tipos | Implementar exclusão de tipos | [#12](https://github.com/org/repo/issues/12) | 3 | | <ul><li>[ ] Não</li></ul> |
+| Tipos | Implementar edição de tipos | [#13](https://github.com/org/repo/issues/13) | 5 | | <ul><li>[ ] Não</li></ul> |
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação |
@@ -44,6 +56,7 @@ Sistema de [Funcionalidade] | [Descrição da Tarefa] | [Issues relacionadas] | 
 | Desenvolvedor 1 | Executou com êxito as atividades propostas. | 1.0 |
 | Desenvolvedor 2 | Executou com êxito as atividades propostas. | 1.0 |
 | Desenvolvedor 3 | Executou com êxito as atividades propostas. | 1.0 |
+| Desenvolvedor 4 | Executou com êxito as atividades propostas. | 1.0 |
 
 ## Sprint Review
 
