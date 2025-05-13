@@ -1,5 +1,3 @@
-
-
 # Atalhos
 - [1ª Iteração](#1º-iteração)
 - [2ª Iteração](#2º-iteração)
@@ -8,57 +6,57 @@
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator |
 | --- | --- | --- | ---|
-| 12/05/2025 | 0.1 | Sprint 1: Planejamento | [Thales Rodrigues](https://github.com/thalesapenas) |
-| 13/05/2025 | 0.2 | Sprint 1: Confirmação dos responsáveis pelos casos de uso iniciais | [Izaías Lima](https://github.com/izaiasmorais) |
-| DD/MM/AAAA | 0.3 | Sprint 1: Review e Retrospective | Nome do Desenvolvedor |
-| ... | ... | ... | ... |
+| **12/05/2025** | 0.1 | Sprint 1: Planejamento | [Thales Rodrigues](https://github.com/thalesapenas) |
+| **13/05/2025** | 0.2 | Sprint 1: Confirmação dos responsáveis pelos casos de uso iniciais | [Izaías Lima](https://github.com/izaiasmorais) |
+| **13/05/2025** | 0.3 | Sprint 1: Melhoria na separação de cada caso de uso | [Izaías Lima](https://github.com/izaiasmorais) |
 
 # 1º Iteração
 
 ## Informações do Sprint
 | Descrição | Valor |
 |:--- |:--- |
-| Data de Início | 13/05/2025 |
-| Data de Término | 27/05/2025 |
-| Total de Pontos | 61 |
-| Duração | 14 dias |
-| Líder | [Izaías Lima](https://github.com/izaiasmorais) |
+| **Data de Início** | 13/05/2025 |
+| **Data de Término** | 27/05/2025 |
+| **Total de Pontos** | 55 |
+| **Duração** | 14 dias |
+| **Líder** | [Izaías Lima](https://github.com/izaiasmorais) |
 
 ## Papéis
 | Papel | Nome |
 |:---|:---|
-| Desenvolvedora e Avaliadora | [Allycia Rocha](https://github.com/allyciaroxha) |
-| Desenvolvedor e Avaliador | [Jailson Zarur](https://github.com/jailsonzarur) |
-| Desenvolvedor e Avaliador | [Izaías Lima](https://github.com/izaiasmorais) |
-| Desenvolvedor e Avaliador | [Thales Rodrigues](https://github.com/thalesapenas) |
-
+| **Dono do Produto, Desenvolvedor e Avaliador** | [Izaías Lima](https://github.com/izaiasmorais) |
+| **Desenvolvedora e Avaliadora** | [Allycia Rocha](https://github.com/allyciaroxha) |
+| **Desenvolvedor e Avaliador** | [Jailson Zarur](https://github.com/jailsonzarur) |
+| **Desenvolvedor e Avaliador** | [Thales Rodrigues](https://github.com/thalesapenas) |
 
 ## História Planejada do Sprint
-| Casos de Uso | Tarefa | Issues | Pontos | Responsável | Finalizada |
+| Casos de Uso | Tarefa | Issue | Pontos | Responsável | Finalizada |
 |:---|:---|:---|:--- |:---|:---|
-| Autenticação | Implementar cadastro de usuário | [#1](https://github.com/ES2-UFPI/plaseg/issues/1) | 5 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] Não</li></ul> |
-| Autenticação | Implementar busca de perfil do usuário | [#2](https://github.com/ES2-UFPI/plaseg/issues/2) | 3 | | <ul><li>[ ] Não</li></ul> |
-| Autenticação | Implementar autenticação do usuário | [#3](https://github.com/ES2-UFPI/plaseg/issues/3) | 8 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] Não</li></ul> |
-| Municípios | Implementar cadastro de município | [#4](https://github.com/ES2-UFPI/plaseg/issues/4) | 5 | | <ul><li>[ ] Não</li></ul> |
-| Municípios | Implementar busca de município | [#5](https://github.com/ES2-UFPI/plaseg/issues/5) | 3 | | <ul><li>[ ] Não</li></ul> |
-| Oportunidades | Implementar criação de oportunidade | [#6](https://github.com/ES2-UFPI/plaseg/issues/6) | 8 | | <ul><li>[ ] Não</li></ul> |
-| Oportunidades | Implementar busca de oportunidades | [#7](https://github.com/ES2-UFPI/plaseg/issues/7) | 5 | | <ul><li>[ ] Não</li></ul> |
-| Oportunidades | Implementar busca de oportunidade por ID | [#8](https://github.com/ES2-UFPI/plaseg/issues/8) | 3 | | <ul><li>[ ] Não</li></ul> |
-| Oportunidades | Implementar edição de oportunidade | [#9](https://github.com/ES2-UFPI/plaseg/issues/9) | 5 | | <ul><li>[ ] Não</li></ul> |
-| Tipos | Implementar criação de tipos | [#10](https://github.com/ES2-UFPI/plaseg/issues/10) | 5 | | <ul><li>[ ] Não</li></ul> |
-| Tipos | Implementar busca de tipos | [#11](https://github.com/org/repo/issues/11) | 3 | | <ul><li>[ ] Não</li></ul> |
-| Tipos | Implementar exclusão de tipos | [#12](https://github.com/ES2-UFPI/plaseg/issues/12) | 3 | | <ul><li>[ ] Não</li></ul> |
-| Tipos | Implementar edição de tipos | [#13](https://github.com/ES2-UFPI/plaseg/issues/13) | 5 | | <ul><li>[ ] Não</li></ul> |
-| Autenticação | Criar tela de cadastro de usuário | [#14](https://github.com/ES2-UFPI/plaseg/issues/14) | 5 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] Não</li></ul> |
-| Autenticação | Criar tela de autenticação | [#15](https://github.com/ES2-UFPI/plaseg/issues/15) | 5 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] Não</li></ul> |
+| **Autenticação** | [Backend] Criar rota de cadastro de usuário | [#1](https://github.com/ES2-UFPI/plaseg/issues/1) | 5 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[x] </li></ul> |
+| **Autenticação** | [Backend] Criar rota de autenticação de usuário | [#2](https://github.com/ES2-UFPI/plaseg/issues/2) | 5 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
+| **Autenticação** | [Frontend] Criar tela de cadastro de usuário | [#3](https://github.com/ES2-UFPI/plaseg/issues/3) | 5 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
+| **Autenticação** | [Frontend] Criar tela de autenticação de usuário | [#4](https://github.com/ES2-UFPI/plaseg/issues/4) | 5 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[x] </li></ul> |
+| **Municípios** | [Frontend] Integrar rotas de cadastro e autenticação com o frontend | [#5](https://github.com/ES2-UFPI/plaseg/issues/5) | 4 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
+| **Municípios** | [Backend] Criar rota de cadastro de município | [#6](https://github.com/ES2-UFPI/plaseg/issues/6) | 4 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] </li></ul> |
+| **Municípios** | [Backend] Criar rota de editor de município | [#7](https://github.com/ES2-UFPI/plaseg/issues/7) | 4 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] </li></ul> |
+| **Municípios** | [Frontend] Criar tela de cadastro de município (formulário multi-etapas) | [#8](https://github.com/ES2-UFPI/plaseg/issues/8) | 4 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
+| **Tipos** | [Backend] Criar rotas de CRUD de tipos | [#9](https://github.com/ES2-UFPI/plaseg/issues/9) | 3 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] </li></ul> |
+| **Administradores** | [Backend] Criar rotas de CRUD de administradores | [#10](https://github.com/ES2-UFPI/plaseg/issues/10) | 3 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] </li></ul> |
+| **Administradores** | [Frontend] Criar página de painel de administrador | [#11](https://github.com/ES2-UFPI/plaseg/issues/11) | 3 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
+| **Tipos** | [Frontend] Criar página de gerenciamento de tipos | [#12](https://github.com/ES2-UFPI/plaseg/issues/12) | 3 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
+| **Administradores** | [Frontend] Criar página de gerenciamento de administradores | [#13](https://github.com/ES2-UFPI/plaseg/issues/13) | 3 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
+| **Oportunidades** | [Backend] Criar rotas de CRUD de oportunidades | [#14](https://github.com/ES2-UFPI/plaseg/issues/14) | 2 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] </li></ul> |
+| **Produtos Base** | [Backend] Criar rotas de CRUD de produtos base | [#15](https://github.com/ES2-UFPI/plaseg/issues/15) | 2 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] </li></ul> |
+| **Oportunidades** | [Frontend] Criar página de gerenciamento de oportunidades | [#16](https://github.com/ES2-UFPI/plaseg/issues/16) | 2 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
+| **Produtos Base** | [Frontend] Criar página de gerenciamento de produtos base | [#17](https://github.com/ES2-UFPI/plaseg/issues/17) | 2 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação |
 |:---|:---|:---|
-| Desenvolvedor 1 | Executou com êxito as atividades propostas. | 1.0 |
-| Desenvolvedor 2 | Executou com êxito as atividades propostas. | 1.0 |
-| Desenvolvedor 3 | Executou com êxito as atividades propostas. | 1.0 |
-| Desenvolvedor 4 | Executou com êxito as atividades propostas. | 1.0 |
+| [Izaías Lima](https://github.com/izaiasmorais) | | |
+| [Allycia Rocha](https://github.com/allyciaroxha) | | |
+| [Jailson Zarur](https://github.com/jailsonzarur) | | |
+| [Thales Rodrigues](https://github.com/thalesapenas) | | |
 
 ## Sprint Review
 
