@@ -48,7 +48,7 @@
 | **Oportunidades** | [Backend] Criar rotas de CRUD de oportunidades | [#14](https://github.com/ES2-UFPI/plaseg/issues/14) | 2 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] </li></ul> |
 | **Produtos Base** | [Backend] Criar rotas de CRUD de produtos base | [#15](https://github.com/ES2-UFPI/plaseg/issues/15) | 2 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] </li></ul> |
 | **Oportunidades** | [Frontend] Criar página de gerenciamento de oportunidades | [#16](https://github.com/ES2-UFPI/plaseg/issues/16) | 2 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
-| **Produtos Base** | [Frontend] Criar página de gerenciamento de produtos base | [#17](https://github.com/ES2-UFPI/plaseg/issues/17) | 2 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
+| **Produtos Base** | [Frontend] Criar página de gerenciamento de produtos base | [#19](https://github.com/ES2-UFPI/plaseg/issues/19) | 2 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação |
