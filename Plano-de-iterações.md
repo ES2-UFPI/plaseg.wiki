@@ -9,6 +9,7 @@
 | **12/05/2025** | 0.1 | Sprint 1: Planejamento | [Thales Rodrigues](https://github.com/thalesapenas) |
 | **13/05/2025** | 0.2 | Sprint 1: Confirmação dos responsáveis pelos casos de uso iniciais | [Izaías Lima](https://github.com/izaiasmorais) |
 | **13/05/2025** | 0.3 | Sprint 1: Melhoria na separação de cada caso de uso | [Izaías Lima](https://github.com/izaiasmorais) |
+| **20/05/2025** | 0.4 | Sprint 1: Revisão das atividades, reorganização das prioridades | [Izaías Lima](https://github.com/izaiasmorais) |
 
 # 1º Iteração
 
