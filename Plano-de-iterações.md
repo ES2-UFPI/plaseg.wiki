@@ -18,7 +18,7 @@
 |:--- |:--- |
 | **Data de Início** | 13/05/2025 |
 | **Data de Término** | 27/05/2025 |
-| **Total de Pontos** | 55 |
+| **Total de Pontos** | 59 |
 | **Duração** | 14 dias |
 | **Líder** | [Izaías Lima](https://github.com/izaiasmorais) |
 
