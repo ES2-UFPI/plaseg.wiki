@@ -36,12 +36,12 @@
 | **Autenticação** | [Backend] Criar rota de autenticação de usuário | [#2](https://github.com/ES2-UFPI/plaseg/issues/2) | 5 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
 | **Autenticação** | [Frontend] Criar tela de cadastro de usuário | [#3](https://github.com/ES2-UFPI/plaseg/issues/3) | 5 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
 | **Autenticação** | [Frontend] Criar tela de autenticação de usuário | [#4](https://github.com/ES2-UFPI/plaseg/issues/4) | 5 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[x] </li></ul> |
-| **Municípios** | [Frontend] Integrar rotas de cadastro e autenticação com o frontend | [#5](https://github.com/ES2-UFPI/plaseg/issues/5) | 4 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
-| **Municípios** | [Backend] Criar rota de cadastro de município | [#6](https://github.com/ES2-UFPI/plaseg/issues/6) | 4 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] </li></ul> |
-| **Municípios** | [Backend] Criar rota de editor de município | [#7](https://github.com/ES2-UFPI/plaseg/issues/7) | 4 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] </li></ul> |
-| **Municípios** | [Frontend] Criar tela de cadastro de município (formulário multi-etapas) | [#8](https://github.com/ES2-UFPI/plaseg/issues/8) | 4 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
-| **Tipos** | [Backend] Criar rotas de CRUD de tipos | [#9](https://github.com/ES2-UFPI/plaseg/issues/9) | 3 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] </li></ul> |
-| **Administradores** | [Backend] Criar rotas de CRUD de administradores | [#10](https://github.com/ES2-UFPI/plaseg/issues/10) | 3 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] </li></ul> |
+| **Municípios** | [Frontend] Integrar rotas de cadastro e autenticação com o frontend | [#5](https://github.com/ES2-UFPI/plaseg/issues/5) | 4 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[x] </li></ul> |
+| **Municípios** | [Backend] Criar rota de cadastro de município | [#6](https://github.com/ES2-UFPI/plaseg/issues/6) | 4 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
+| **Municípios** | [Frontend] Criar tela de cadastro de município | [#8](https://github.com/ES2-UFPI/plaseg/issues/8) | 4 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
+| **Tipos** | [Backend] Criar rotas de CRUD de tipos | [#9](https://github.com/ES2-UFPI/plaseg/issues/9) | 4 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[x] </li></ul> |
+| **Municípios** | [Backend] Criar rotas de CRUD de produtos base | [#7](https://github.com/ES2-UFPI/plaseg/issues/7) | 3 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] </li></ul> |
+| **Administradores** | [Backend] Criar rotas de CRUD de administradores | [#10](https://github.com/ES2-UFPI/plaseg/issues/10) | 3 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
 | **Administradores** | [Frontend] Criar página de painel de administrador | [#11](https://github.com/ES2-UFPI/plaseg/issues/11) | 3 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
 | **Tipos** | [Frontend] Criar página de gerenciamento de tipos | [#12](https://github.com/ES2-UFPI/plaseg/issues/12) | 3 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
 | **Administradores** | [Frontend] Criar página de gerenciamento de administradores | [#13](https://github.com/ES2-UFPI/plaseg/issues/13) | 3 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
