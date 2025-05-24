@@ -10,6 +10,7 @@
 | **13/05/2025** | 0.2 | Sprint 1: Confirmação dos responsáveis pelos casos de uso iniciais | [Izaías Lima](https://github.com/izaiasmorais) |
 | **13/05/2025** | 0.3 | Sprint 1: Melhoria na separação de cada caso de uso | [Izaías Lima](https://github.com/izaiasmorais) |
 | **20/05/2025** | 0.4 | Sprint 1: Revisão das atividades, reorganização das prioridades | [Izaías Lima](https://github.com/izaiasmorais) |
+| **24/05/2025** | 0.5 | Sprint 1: Revisão das atividades finais da interação I | [Izaías Lima](https://github.com/izaiasmorais) |
 
 # 1º Iteração
 
@@ -45,11 +46,11 @@
 | **Administradores** | [Backend] Criar rotas de CRUD de administradores | [#10](https://github.com/ES2-UFPI/plaseg/issues/10) | 3 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
 | **Administradores** | [Frontend] Criar página de painel de administrador | [#11](https://github.com/ES2-UFPI/plaseg/issues/11) | 3 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[x] </li></ul> |
 | **Administradores** | [Frontend] Criar página de gerenciamento de administradores | [#13](https://github.com/ES2-UFPI/plaseg/issues/13) | 3 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
-| **Tipos** | [Frontend] Criar página de gerenciamento de tipos | [#12](https://github.com/ES2-UFPI/plaseg/issues/12) | 3 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
-| **Oportunidades** | [Backend] Criar rotas de CRUD de oportunidades | [#14](https://github.com/ES2-UFPI/plaseg/issues/14) | 2 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] </li></ul> |
-| **Produtos Base** | [Backend] Criar rotas de CRUD de produtos específicos | [#15](https://github.com/ES2-UFPI/plaseg/issues/15) | 2 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] </li></ul> |
+| **Tipos** | [Frontend] Criar página de gerenciamento de tipos | [#12](https://github.com/ES2-UFPI/plaseg/issues/12) | 3 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
 | **Oportunidades** | [Frontend] Criar página de gerenciamento de oportunidades | [#16](https://github.com/ES2-UFPI/plaseg/issues/16) | 2 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
-| **Produtos Base** | [Frontend] Criar página de gerenciamento de produtos base | [#19](https://github.com/ES2-UFPI/plaseg/issues/19) | 2 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
+| **Oportunidades** | [Backend] Criar rotas de CRUD de oportunidades | [#14](https://github.com/ES2-UFPI/plaseg/issues/14) | 2 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
+| **Produtos Base** | [Backend] Criar rotas de CRUD de produtos específicos | [#15](https://github.com/ES2-UFPI/plaseg/issues/15) | 2 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[x] </li></ul> |
+| **Produtos Base** | [Frontend] Criar página de gerenciamento de produtos base | [#19](https://github.com/ES2-UFPI/plaseg/issues/19) | 2 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[x] </li></ul> |
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação |
