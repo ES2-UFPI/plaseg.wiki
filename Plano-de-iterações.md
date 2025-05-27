@@ -64,18 +64,38 @@
 ## Sprint Review
 
 ### Planejado
-- [Lista de objetivos planejados para a sprint]
+- Implementar sistema completo de autenticação (cadastro e login) no backend e frontend
+- Desenvolver funcionalidades de gerenciamento de municípios (cadastro e CRUD)
+- Criar sistema de gerenciamento de tipos com operações CRUD completas
+- Implementar gerenciamento de administradores (backend e frontend)
+- Desenvolver sistema de produtos base com operações CRUD
+- Criar funcionalidades para gerenciamento de oportunidades
+- Implementar produtos específicos no backend
+- Integrar frontend com as rotas de backend desenvolvidas
 
 ### Implementado
-- [Lista de objetivos efetivamente implementados]
+- Sistema de autenticação completo (cadastro e login) - backend e frontend
+- Rotas de cadastro e autenticação integradas com o frontend
+- Sistema de cadastro de municípios - backend e frontend
+- Sistema completo de CRUD para tipos - backend e frontend
+- Sistema de gerenciamento de administradores - backend e frontend
+- Painel administrativo funcional
+- Sistema de CRUD para produtos base - backend e frontend
+- Sistema de gerenciamento de oportunidades - backend e frontend
+- Rotas de CRUD para produtos específicos no backend
 
 ## Sprint Retrospective
 
 ### Problemas
-- [Lista de problemas encontrados durante a sprint]
+- Problemas de integração entre frontend e backend causada pela falta de uma hospedagem.
 
 ### Ações
-- [Lista de ações para mitigar os problemas identificados]
+- Revisar a distribuição de pontos e tarefas para equilibrar melhor a carga de trabalho entre os membros
+- Estabelecer reuniões de sincronização mais frequentes entre desenvolvedores de frontend e backend
+- Implementar testes automatizados para garantir a qualidade das funcionalidades desenvolvidas
+- Criar documentação técnica para facilitar a manutenção e evolução do sistema
+- Definir padrões de código e arquitetura para manter consistência no projeto
+- Planejar sprints futuras com base nas lições aprendidas sobre estimativas e dependências
 
 ***
 
