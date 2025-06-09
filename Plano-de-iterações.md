@@ -12,6 +12,7 @@
 | **20/05/2025** | 0.4 | Sprint 1: Revisão das atividades, reorganização das prioridades | [Izaías Lima](https://github.com/izaiasmorais) |
 | **24/05/2025** | 0.5 | Sprint 1: Revisão das atividades finais da interação I | [Izaías Lima](https://github.com/izaiasmorais) |
 | **26/05/2025** | 0.6 | Sprint 1: Avaliação de desempenho dos membros | [Izaías Lima](https://github.com/izaiasmorais) |
+| **09/06/2025** | 0.7 | Sprint 2: Planejamento | [Jailson Zarur](https://github.com/jailsonzarur) |
 
 # 1º Iteração
 
@@ -100,7 +101,43 @@
 ***
 
 # 2º Iteração
-[Seguir o mesmo formato da 1ª Iteração]
+
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| **Data de Início** | 10/06/2025 |
+| **Data de Término** | 24/06/2025 |
+| **Total de Pontos** | 68 |
+| **Duração** | 14 dias |
+| **Líder** | [Jailson Zarur](https://github.com/jailsonzarur) |
+
+## Papéis
+| Papel | Nome |
+|:---|:---|
+| **Dono do Produto, Desenvolvedor e Avaliador** | [Jailson Zarur](https://github.com/jailsonzarur) |
+| **Desenvolvedor e Avaliador** | [Izaías Lima](https://github.com/izaiasmorais) |
+| **Desenvolvedora e Avaliadora** | [Allycia Rocha](https://github.com/allyciaroxha) |
+| **Desenvolvedor e Avaliador** | [Thales Rodrigues](https://github.com/thalesapenas) |
+
+| Casos de Uso         | Tarefa                                                                          | Issue                                               | Pontos | Responsável                                         | Finalizada |
+| :------------------- | :------------------------------------------------------------------------------ | :-------------------------------------------------- | :----- | :-------------------------------------------------- | :--------- |
+| **Documentos** | [Backend] Modelagem de documentos e campos de um documento | [#1](https://github.com/ES2-UFPI/plaseg/issues/1)| 5 | [Jailson Zarur](https://github.com/jailsonzarur)||
+| **Tipos de Projeto** | [Backend] Criar CRUD básico de tipos de projeto | [#1](https://github.com/ES2-UFPI/plaseg/issues/1)| 5 | [Thales Rodrigues](https://github.com/thalesapenas) ||
+| **Tipos de Projeto** | [Frontend] Criar página de gerenciamento de tipos de projeto| [#21](https://github.com/ES2-UFPI/plaseg/issues/21) | 5 | [Allycia Rocha](https://github.com/allyciaroxha)||
+| **Oportunidades** | [Backend] Atualizar rotas de oportunidade para a criação de documentos desta | [#1](https://github.com/ES2-UFPI/plaseg/issues/1)| 5 | [Jailson Zarur](https://github.com/jailsonzarur)||
+| **Oportunidades** | [Frontend] Atualizar página de criação de oportunidade para integrar criação de documentos vinculados à oportunidade | [#22](https://github.com/ES2-UFPI/plaseg/issues/22) | 5 | [Izaías Lima](https://github.com/izaiasmorais)||
+| **Oportunidades**| [Backend] Implementar vínculo entre tipos de projeto e oportunidades | [#1](https://github.com/ES2-UFPI/plaseg/issues/1) | 4 | [Thales Rodrigues](https://github.com/thalesapenas) ||
+| **Oportunidades**| [Frontend] Exibir tipos de projeto disponíveis ao criar/editar oportunidade | [#23](https://github.com/ES2-UFPI/plaseg/issues/23) | 4 | [Allycia Rocha](https://github.com/allyciaroxha) ||
+| **Projetos** | [Backend] Criar rota de criação parcial de um Projeto | [#1](https://github.com/ES2-UFPI/plaseg/issues/1) | 4 | [Jailson Zarur](https://github.com/jailsonzarur)||
+| **Projetos** | [Frontend] Criar modal de criação parcial de projeto | [#24](https://github.com/ES2-UFPI/plaseg/issues/24) | 4 | [Izaías Lima](https://github.com/izaiasmorais) ||
+| **Projetos** | [Frontend] Criar interface para edição de informações gerais de projeto | [#25](https://github.com/ES2-UFPI/plaseg/issues/25) | 4 | [Allycia Rocha](https://github.com/allyciaroxha)||
+| **Projetos** | [Backend] Criar rota de atualização de um campo de um documento de um projeto  | [#1](https://github.com/ES2-UFPI/plaseg/issues/1) | 4 | [Thales Rodrigues](https://github.com/thalesapenas) ||
+| **Projetos** | [Backend] Criar rota de atualização de informações gerais de um projeto | [#1](https://github.com/ES2-UFPI/plaseg/issues/1)   | 3 | [Thales Rodrigues](https://github.com/thalesapenas) ||
+| **Projetos** | [Frontend] Criar interface para edição de campo de documento dentro do projeto | [#26](https://github.com/ES2-UFPI/plaseg/issues/26) | 3 | [Izaías Lima](https://github.com/izaiasmorais)||
+| **Projetos** | [Backend] Criar rota adição de produtos bases à um projeto | [#1](https://github.com/ES2-UFPI/plaseg/issues/1) | 3 | [Thales Rodrigues](https://github.com/thalesapenas) ||
+| **Projetos** | [Frontend] Criar interface para adicionar produtos base ao projeto | [#27](https://github.com/ES2-UFPI/plaseg/issues/27) | 3 | [Allycia Rocha](https://github.com/allyciaroxha)|
+| **Projetos** | [Backend] Criar rota de listagem de projetos | [#1](https://github.com/ES2-UFPI/plaseg/issues/1) | 3 | [Jailson Zarur](https://github.com/jailsonzarur) ||
+| **Projetos** | [Frontend] Criar página de listagem de projetos | [#28](https://github.com/ES2-UFPI/plaseg/issues/28) | 3 | [Izaías Lima](https://github.com/izaiasmorais) ||
 
 # 3º Iteração
 [Seguir o mesmo formato da 1ª Iteração]
