@@ -34,7 +34,7 @@
 | **Desenvolvedor e Avaliador** | [Thales Rodrigues](https://github.com/thalesapenas) |
 
 ## História Planejada do Sprint
-| Casos de Uso | Tarefa | Issue | Pontos | Responsável | Finalizada |
+| Backlog | Tarefa | Issue | Pontos | Responsável | Finalizada |
 |:---|:---|:---|:--- |:---|:---|
 | **Autenticação** | [Backend] Criar rota de cadastro de usuário | [#1](https://github.com/ES2-UFPI/plaseg/issues/1) | 5 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[x] </li></ul> |
 | **Autenticação** | [Backend] Criar rota de autenticação de usuário | [#2](https://github.com/ES2-UFPI/plaseg/issues/2) | 5 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
@@ -119,7 +119,7 @@
 | **Desenvolvedora e Avaliadora** | [Allycia Rocha](https://github.com/allyciaroxha) |
 | **Desenvolvedor e Avaliador** | [Thales Rodrigues](https://github.com/thalesapenas) |
 
-| Casos de Uso         | Tarefa                                                                          | Issue                                               | Pontos | Responsável                                         | Finalizada |
+| Backlog         | Tarefa                                                                          | Issue                                               | Pontos | Responsável                                         | Finalizada |
 | :------------------- | :------------------------------------------------------------------------------ | :-------------------------------------------------- | :----- | :-------------------------------------------------- | :--------- |
 | **Documentos** | [Backend] Modelagem de documentos e campos de um documento | [#1](https://github.com/ES2-UFPI/plaseg/issues/1)| 5 | [Jailson Zarur](https://github.com/jailsonzarur)||
 | **Tipos de Projeto** | [Backend] Criar CRUD básico de tipos de projeto | [#1](https://github.com/ES2-UFPI/plaseg/issues/1)| 5 | [Thales Rodrigues](https://github.com/thalesapenas) ||
