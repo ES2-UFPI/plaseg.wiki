@@ -121,9 +121,9 @@
 
 | Backlog         | Tarefa                                                                          | Issue                                               | Pontos | Responsável                                         | Finalizada |
 | :------------------- | :------------------------------------------------------------------------------ | :-------------------------------------------------- | :----- | :-------------------------------------------------- | :--------- |
-| **Documentos** | [Backend] Modelagem de documentos e campos de um documento | [#1](https://github.com/ES2-UFPI/plaseg/issues/1)| 5 | [Jailson Zarur](https://github.com/jailsonzarur)||
+| **Documentos** | [Backend] Modelagem de documentos e campos de um documento | [#45](https://github.com/ES2-UFPI/plaseg/issues/45)| 5 | [Jailson Zarur](https://github.com/jailsonzarur)||
 | **Tipos de Projeto** | [Backend] Criar CRUD básico de tipos de projeto | [#1](https://github.com/ES2-UFPI/plaseg/issues/1)| 5 | [Thales Rodrigues](https://github.com/thalesapenas) ||
-| **Tipos de Projeto** | [Frontend] Criar página de gerenciamento de tipos de projeto| [#21](https://github.com/ES2-UFPI/plaseg/issues/21) | 5 | [Allycia Rocha](https://github.com/allyciaroxha)||
+| **Tipos de Projeto** | [Frontend] Criar página de gerenciamento de tipos de projeto| [#44](https://github.com/ES2-UFPI/plaseg/issues/44) | 5 | [Allycia Rocha](https://github.com/allyciaroxha)||
 | **Oportunidades** | [Backend] Atualizar rotas de oportunidade para a criação de documentos desta | [#1](https://github.com/ES2-UFPI/plaseg/issues/1)| 5 | [Jailson Zarur](https://github.com/jailsonzarur)||
 | **Oportunidades** | [Frontend] Atualizar página de criação de oportunidade para integrar criação de documentos vinculados à oportunidade | [#22](https://github.com/ES2-UFPI/plaseg/issues/22) | 5 | [Izaías Lima](https://github.com/izaiasmorais)||
 | **Oportunidades**| [Backend] Implementar vínculo entre tipos de projeto e oportunidades | [#1](https://github.com/ES2-UFPI/plaseg/issues/1) | 4 | [Thales Rodrigues](https://github.com/thalesapenas) ||
