@@ -1,7 +1,6 @@
 # Atalhos
 - [1ª Iteração](#1º-iteração)
 - [2ª Iteração](#2º-iteração)
-- [3ª Iteração](#3º-iteração)
 
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator |
@@ -107,8 +106,8 @@
 ## Informações do Sprint
 | Descrição | Valor |
 |:--- |:--- |
-| **Data de Início** | 10/06/2025 |
-| **Data de Término** | 24/06/2025 |
+| **Data de Início** | 12/06/2025 |
+| **Data de Término** | 26/06/2025 |
 | **Total de Pontos** | 60 |
 | **Duração** | 14 dias |
 | **Líder** | [Jailson Zarur](https://github.com/jailsonzarur) |
@@ -144,6 +143,3 @@
 | **Projetos** | [Backend] Criar rota de exportar o projeto em pdf | [#66](https://github.com/ES2-UFPI/plaseg/issues/66) | 1 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] </li></ul> |
 | **Projetos** | [Frontend] Implementar rota de gerar um pdf de um projeto | [#67](https://github.com/ES2-UFPI/plaseg/issues/67) | 1 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
 | **Projetos** | [Frontend] Implementar rota de exportar o projeto em pdf | [#68](https://github.com/ES2-UFPI/plaseg/issues/68) | 1 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
-
-# 3º Iteração
-[Seguir o mesmo formato da 1ª Iteração]
