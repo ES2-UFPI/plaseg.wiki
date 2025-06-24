@@ -133,7 +133,7 @@
 | **Projetos** | [Backend] Criar rota de criar um projeto parcialmente | [#49](https://github.com/ES2-UFPI/plaseg/issues/49) | 4 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[x] </li></ul> |
 | **Oportunidades** | [Frontend] Atualizar listagem de oportunidades | [#55](https://github.com/ES2-UFPI/plaseg/issues/55) | 4 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[x] </li></ul> |
 | **Municípios** | [Frontend] Atualizar implementação da rota de criação de município | [#56](https://github.com/ES2-UFPI/plaseg/issues/56) | 4 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
-| **Projetos** | [Backend] Criar rota de listagem de projetos | [#57](https://github.com/ES2-UFPI/plaseg/issues/57) | 3 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[x] </li></ul> |
+| **Projetos** | [Backend] Criar rota de listagem de projetos | [#57](https://github.com/ES2-UFPI/plaseg/issues/57) | 3 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
 | **Projetos** | [Backend] Criar rota atualizar informações gerais | [#58](https://github.com/ES2-UFPI/plaseg/issues/58) | 3 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
 | **Projetos** | [Frontend] Implementar rota de listagem de projetos | [#59](https://github.com/ES2-UFPI/plaseg/issues/59) | 3 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
 | **Projetos** | [Frontend] Implementar funcionalidade de atualizar informações gerais de um projeto | [#60](https://github.com/ES2-UFPI/plaseg/issues/60) | 3 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
