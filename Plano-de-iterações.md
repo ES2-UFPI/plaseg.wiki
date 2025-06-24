@@ -12,8 +12,9 @@
 | **24/05/2025** | 0.5 | Sprint 1: Revisão das atividades finais da interação I | [Izaías Lima](https://github.com/izaiasmorais) |
 | **26/05/2025** | 0.6 | Sprint 1: Avaliação de desempenho dos membros | [Izaías Lima](https://github.com/izaiasmorais) |
 | **09/06/2025** | 0.7 | Sprint 2: Planejamento | [Jailson Zarur](https://github.com/jailsonzarur) |
-| **12/06/2025** | 0.8 | Sprint 2: Reorganização das tarefas | [Izaías Lima](https://github.com/izaiasmorais) |
-| **17/06/2025** | 0.9 | Sprint 2: Reorganização das tarefas | [Izaías Lima](https://github.com/izaiasmorais) |
+| **12/06/2025** | 0.8 | Sprint 2: Reorganização das tarefas da sprint 2 | [Izaías Lima](https://github.com/izaiasmorais) |
+| **17/06/2025** | 0.9 | Sprint 2: Reorganização das tarefas da sprint 2 | [Izaías Lima](https://github.com/izaiasmorais) |
+| **24/06/2025** | 1.0 | Sprint 2: Reorganização das tarefas da sprint 2 | [Izaías Lima](https://github.com/izaiasmorais) |
 
 # 1º Iteração
 
@@ -108,7 +109,7 @@
 |:--- |:--- |
 | **Data de Início** | 12/06/2025 |
 | **Data de Término** | 26/06/2025 |
-| **Total de Pontos** | 60 |
+| **Total de Pontos** | 58 |
 | **Duração** | 14 dias |
 | **Líder** | [Jailson Zarur](https://github.com/jailsonzarur) |
 
@@ -127,19 +128,17 @@
 | **Tipos de Projetos** | [Backend] Criar rotas de criar e listar tipos de projeto | [#46](https://github.com/ES2-UFPI/plaseg/issues/46) | 5 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
 | **Tipos de Projetos** | [Frontend] Implementar rota de criar e listar tipos de projetos | [#44](https://github.com/ES2-UFPI/plaseg/issues/44) | 5 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[x] </li></ul> |
 | **Oportunidades** | [Frontend] Atualizar implementação da rota de criar oportunidades | [#48](https://github.com/ES2-UFPI/plaseg/issues/48) | 5 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
-| **Oportunidades** | [Backend] Atualizar rotas de criação e listagem de oportunidades | [#47](https://github.com/ES2-UFPI/plaseg/issues/47) | 4 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] </li></ul> |
-| **Projetos** | [Backend] Criar rota de criar um projeto parcialmente | [#49](https://github.com/ES2-UFPI/plaseg/issues/49) | 4 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] </li></ul> |
-| **Oportunidades** | [Frontend] Atualizar listagem de oportunidades | [#55](https://github.com/ES2-UFPI/plaseg/issues/55) | 4 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
-| **Municípios** | [Frontend] Atualizar implementação da rota de criação de município | [#56](https://github.com/ES2-UFPI/plaseg/issues/56) | 4 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
-| **Projetos** | [Backend] Criar rota de listagem de projetos | [#57](https://github.com/ES2-UFPI/plaseg/issues/57) | 3 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] </li></ul> |
-| **Projetos** | [Backend] Criar rota atualizar informações gerais | [#58](https://github.com/ES2-UFPI/plaseg/issues/58) | 3 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] </li></ul> |
-| **Projetos** | [Frontend] Implementar rota de listagem de projetos | [#59](https://github.com/ES2-UFPI/plaseg/issues/59) | 3 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
-| **Projetos** | [Frontend] Implementar rota de atualizar informações gerais | [#60](https://github.com/ES2-UFPI/plaseg/issues/60) | 3 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
-| **Produtos Base** | [Backend] Criar rota de adicionar um produto base a um projeto | [#61](https://github.com/ES2-UFPI/plaseg/issues/61) | 2 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] </li></ul> |
-| **Projetos** | [Backend] Criar rota de atualizar o valor de um campo de um documento de um projeto | [#62](https://github.com/ES2-UFPI/plaseg/issues/62) | 2 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] </li></ul> |
-| **Projetos** | [Frontend] Implementar rota de atualizar o campo de um documento de um projeto | [#63](https://github.com/ES2-UFPI/plaseg/issues/63) | 2 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
-| **Produtos Base** | [Frontend] Implementar rota de adicionar um produto base a um projeto | [#64](https://github.com/ES2-UFPI/plaseg/issues/64) | 2 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
-| **Projetos** | [Backend] Criar rota de gerar um pdf de um projeto | [#65](https://github.com/ES2-UFPI/plaseg/issues/65) | 1 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[ ] </li></ul> |
-| **Projetos** | [Backend] Criar rota de exportar o projeto em pdf | [#66](https://github.com/ES2-UFPI/plaseg/issues/66) | 1 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[ ] </li></ul> |
+| **Oportunidades** | [Backend] Atualizar rotas de criação e listagem de oportunidades | [#47](https://github.com/ES2-UFPI/plaseg/issues/47) | 4 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
+| **Projetos** | [Backend] Criar rota de criar um projeto parcialmente | [#49](https://github.com/ES2-UFPI/plaseg/issues/49) | 4 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[x] </li></ul> |
+| **Oportunidades** | [Frontend] Atualizar listagem de oportunidades | [#55](https://github.com/ES2-UFPI/plaseg/issues/55) | 4 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[x] </li></ul> |
+| **Municípios** | [Frontend] Atualizar implementação da rota de criação de município | [#56](https://github.com/ES2-UFPI/plaseg/issues/56) | 4 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
+| **Projetos** | [Backend] Criar rota de listagem de projetos | [#57](https://github.com/ES2-UFPI/plaseg/issues/57) | 3 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[x] </li></ul> |
+| **Projetos** | [Backend] Criar rota atualizar informações gerais | [#58](https://github.com/ES2-UFPI/plaseg/issues/58) | 3 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
+| **Projetos** | [Frontend] Implementar rota de listagem de projetos | [#59](https://github.com/ES2-UFPI/plaseg/issues/59) | 3 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
+| **Projetos** | [Frontend] Implementar funcionalidade de atualizar informações gerais de um projeto | [#60](https://github.com/ES2-UFPI/plaseg/issues/60) | 3 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
+| **Produtos Base** | [Backend] Criar rota de adicionar um produto base a um projeto | [#61](https://github.com/ES2-UFPI/plaseg/issues/61) | 2 | [Jailson Zarur](https://github.com/jailsonzarur) | <ul><li>[x] </li></ul> |
+| **Projetos** | [Backend] Criar rota de atualizar o valor de um campo de um documento de um projeto | [#62](https://github.com/ES2-UFPI/plaseg/issues/62) | 2 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
+| **Projetos** | [Frontend] Implementar rota de atualizar o campo de um documento de um projeto | [#63](https://github.com/ES2-UFPI/plaseg/issues/63) | 2 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
+| **Produtos Base** | [Frontend] Implementar rota de adicionar um produto base a um projeto | [#64](https://github.com/ES2-UFPI/plaseg/issues/64) | 2 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
 | **Projetos** | [Frontend] Implementar rota de gerar um pdf de um projeto | [#67](https://github.com/ES2-UFPI/plaseg/issues/67) | 1 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
-| **Projetos** | [Frontend] Implementar rota de exportar o projeto em pdf | [#68](https://github.com/ES2-UFPI/plaseg/issues/68) | 1 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
+| **Projetos** | [Frontend] Implementar funcionalidade de gerar valores de campos com IA | [#68](https://github.com/ES2-UFPI/plaseg/issues/68) | 1 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
