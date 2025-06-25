@@ -16,6 +16,7 @@
 | **17/06/2025** | 0.9 | Sprint 2: Reorganização das tarefas da sprint 2 | [Izaías Lima](https://github.com/izaiasmorais) |
 | **24/06/2025** | 1.0 | Sprint 2: Reorganização das tarefas da sprint 2 | [Izaías Lima](https://github.com/izaiasmorais) |
 | **24/06/2025** | 1.1 | Sprint 2: Reorganização das tarefas da sprint 2 | [Izaías Lima](https://github.com/izaiasmorais) |
+| **25/06/2025** | 1.2 | Sprint 2: Reorganização das tarefas da sprint 2 | [Izaías Lima](https://github.com/izaiasmorais) |
 
 # 1º Iteração
 
@@ -141,5 +142,5 @@
 | **Projetos** | [Backend] Criar rota de atualizar o valor de um campo de um documento de um projeto | [#62](https://github.com/ES2-UFPI/plaseg/issues/62) | 2 | [Thales Rodrigues](https://github.com/thalesapenas) | <ul><li>[x] </li></ul> |
 | **Projetos** | [Frontend] Implementar rota de atualizar o campo de um documento de um projeto | [#63](https://github.com/ES2-UFPI/plaseg/issues/63) | 2 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
 | **Produtos Base** | [Frontend] Implementar rota de adicionar um produto base a um projeto | [#64](https://github.com/ES2-UFPI/plaseg/issues/64) | 2 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
-| **Projetos** | [Frontend] Implementar funcionalidade de exportar um projeto em pdf | [#67](https://github.com/ES2-UFPI/plaseg/issues/67) | 1 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
-| **Projetos** | [Frontend] Implementar funcionalidade de gerar valores de campos de documentos do projeto com IA | [#68](https://github.com/ES2-UFPI/plaseg/issues/68) | 1 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
+| **Projetos** | [Frontend] Implementar funcionalidade de gerar valores de campos de documentos do projeto com IA | [#67](https://github.com/ES2-UFPI/plaseg/issues/67) | 1 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
+| **Projetos** | [Frontend] Implementar funcionalidade de exportar um projeto em pdf | [#68](https://github.com/ES2-UFPI/plaseg/issues/67) | 1 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
