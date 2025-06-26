@@ -144,3 +144,54 @@
 | **Produtos Base** | [Frontend] Implementar rota de adicionar um produto base a um projeto | [#64](https://github.com/ES2-UFPI/plaseg/issues/64) | 2 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
 | **Projetos** | [Frontend] Implementar funcionalidade de gerar valores de campos de documentos do projeto com IA | [#67](https://github.com/ES2-UFPI/plaseg/issues/67) | 1 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[ ] </li></ul> |
 | **Projetos** | [Frontend] Implementar funcionalidade de exportar um projeto em pdf | [#68](https://github.com/ES2-UFPI/plaseg/issues/67) | 1 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[ ] </li></ul> |
+
+## Avaliação do Desempenho
+| Membro | Desempenho | Avaliação |
+|:---|:---|:---|
+| [Izaías Lima](https://github.com/izaiasmorais) | Concluiu todas as suas tarefas no frontend com êxito | 1.0 |
+| [Allycia Rocha](https://github.com/allyciaroxha) | Concluiu todas as suas tarefas no frontend com êxito | 1.0 |
+| [Jailson Zarur](https://github.com/jailsonzarur) | Concluiu todas as suas tarefas no backend com êxito | 1.0 |
+| [Thales Rodrigues](https://github.com/thalesapenas) | Concluiu todas as suas tarefas no backend com êxito | 1.0 |
+
+## Sprint Review
+
+### Planejado
+- Modelar e implementar o domínio de projetos, tipos de projetos e documentos no backend
+- Criar e listar tipos de projeto - backend e frontend
+- Atualizar e integrar rotas de oportunidades - backend e frontend
+- Implementar listagem e criação parcial de projetos no backend
+- Atualizar informações gerais de projetos - backend e frontend
+- Adicionar produtos base aos projetos - backend e frontend
+- Atualizar campos de documentos dos projetos - backend e frontend
+- Implementar funcionalidades com IA para preenchimento de campos de projetos
+- Iniciar desenvolvimento da funcionalidade de exportação de projetos em PDF pelo backend
+
+### Implementado
+- Modelagem completa de documentos, tipos de projeto e projeto no backend
+- Rotas de criação e listagem de tipos de projeto implementadas e integradas ao frontend
+- Atualizações completas nas rotas de criação e listagem de oportunidades - backend e frontend
+- Criação parcial de projetos com salvamento progressivo
+- Listagem de projetos e atualização de informações gerais implementadas com sucesso
+- Funcionalidade de adicionar produtos base a projetos finalizada - backend e frontend
+- Atualização de campos de documentos integrada entre backend e frontend
+- Funcionalidade com IA para preenchimento de campos de documentos implementada no frontend
+- Exportação de projetos em PDF implementada diretamente no frontend
+
+> ❗ A exportação de projetos em PDF estava planejada para ser iniciada no backend como preparação para a Sprint 3. No entanto, com o encerramento antecipado das sprints, a equipe precisou adaptar a entrega e desenvolveu a funcionalidade diretamente no frontend para garantir a entrega do recurso.
+
+---
+
+## Sprint Retrospective
+
+### Problemas
+- A exportação de PDF, inicialmente planejada como tarefa backend, teve de ser feita no frontend devido ao encerramento do ciclo de sprints
+- Integrações entre backend e frontend exigiram retrabalho por conta de mudanças simultâneas de contrato e estrutura
+
+### Ações
+- Ajustar o escopo das tarefas em futuras sprints (caso ocorram) para melhor alinhamento com o tempo disponível
+- Manter comunicação assíncrona eficaz entre backend e frontend para minimizar desalinhamentos
+- Documentar endpoints e contratos de API com antecedência
+- Garantir entregas incrementais, mesmo com mudanças de planejamento
+- Registrar decisões técnicas para facilitar o entendimento de trade-offs feitos ao longo do projeto
+
+
