@@ -198,3 +198,11 @@
 - Registrar decisões técnicas para facilitar o entendimento de trade-offs feitos ao longo do projeto
 
 
+## Indícios de testes implementados
+| Membro | Link para o teste |
+|:---|:---|:---|
+| [Jailson Zarur](https://github.com/jailsonzarur) | (https://github.com/ES2-UFPI/plaseg/blob/main/api/src/domain/use-cases/project/create-project-partially.spec.ts) |
+| [Jailson Zarur](https://github.com/jailsonzarur) | (https://github.com/ES2-UFPI/plaseg/blob/main/api/src/infra/http/controllers/products/create-base-product.controller.e2e-spec.ts) |
+| [Thales Rodrigues](https://github.com/thalesapenas) | https://github.com/ES2-UFPI/plaseg/blob/main/api/src/domain/use-cases/project/patch-project-document-field.spec.ts |
+| [Thales Rodrigues](https://github.com/thalesapenas) | https://github.com/ES2-UFPI/plaseg/blob/main/api/src/infra/http/controllers/project/create-project-partially.controller.e2e-spec.ts |
+
