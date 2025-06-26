@@ -176,6 +176,9 @@
 - Atualização de campos de documentos integrada entre backend e frontend
 - Funcionalidade com IA para preenchimento de campos de documentos implementada no frontend
 - Exportação de projetos em PDF implementada diretamente no frontend
+- **Testes unitários desenvolvidos para todos os casos de uso da aplicação**
+- **Testes end-to-end criados para cada controller exposto no backend**
+- **Workflow de CI/CD configurado no GitHub Actions para execução automatizada dos testes**
 
 > ❗ A exportação de projetos em PDF estava planejada para ser iniciada no backend como preparação para a Sprint 3. No entanto, com o encerramento antecipado das sprints, a equipe precisou adaptar a entrega e desenvolveu a funcionalidade diretamente no frontend para garantir a entrega do recurso.
 
