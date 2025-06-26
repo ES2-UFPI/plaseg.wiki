@@ -143,7 +143,7 @@
 | **Projetos** | [Frontend] Implementar rota de atualizar o campo de um documento de um projeto | [#63](https://github.com/ES2-UFPI/plaseg/issues/63) | 2 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
 | **Produtos Base** | [Frontend] Implementar rota de adicionar um produto base a um projeto | [#64](https://github.com/ES2-UFPI/plaseg/issues/64) | 2 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
 | **Projetos** | [Frontend] Implementar funcionalidade de gerar valores de campos de documentos do projeto com IA | [#67](https://github.com/ES2-UFPI/plaseg/issues/67) | 1 | [Allycia Rocha](https://github.com/allyciaroxha) | <ul><li>[x] </li></ul> |
-| **Projetos** | [Frontend] Implementar funcionalidade de exportar um projeto em pdf | [#68](https://github.com/ES2-UFPI/plaseg/issues/67) | 1 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
+| **Projetos** | [Frontend] Implementar funcionalidade de exibir o documento de um projeto em pdf | [#68](https://github.com/ES2-UFPI/plaseg/issues/67) | 1 | [Izaías Lima](https://github.com/izaiasmorais) | <ul><li>[x] </li></ul> |
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação |
